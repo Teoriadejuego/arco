@@ -1,7 +1,7 @@
 {
   "file": "DOVELA.html",
-  "bytes": 1691736,
-  "sha256": "6f799e601feef0fd6b0a3c8c0a76aafaf920d8c36cd6d5e0f5629e66fca92413",
+  "bytes": 2084825,
+  "sha256": "a3b8cfc458f12ec06893bbd56268f21c8530a92fa99bb92dd030fa5eb04ed198",
   "dependencies": [
     "SheetJS (lector Excel local)",
     "Web Crypto (navegador)"

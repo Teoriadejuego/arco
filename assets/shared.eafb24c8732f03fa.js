@@ -1,4 +1,4 @@
-window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Profesional",status:"edición local para revisión",date:"2026-11-23",engineVersion:"1.2.0-coverage.2",dataSchemas:["1.0.0","1.1.0","1.2.0","1.3.0"],salmer:"HTML estático de demostración y servidor local para encuestas, accesos y exportación. El juego por parejas requiere un servicio Empirica.",license:"anual por centro, firmada localmente; CLAVE conserva la lectura",pdfPassword:"clave aleatoria independiente de 128 bits por consulta",watermark:"sin marcas visibles",persistence:!1,physicalDevicesVerified:!1,externalSecurityReview:!1,commercialRightsConfirmed:!1,legalTerms:"2026-10-28-borrador-2",salmerServer:{versionSource:"salmer/empirica/package.json",state:"local-synthetic",persistence:"SQLite en servidor; no encuestas ni claves persistentes en navegador"},review:"Cobertura de redes por informantes elegibles y válidos, referencias de puntuación y PDF con clave independiente."},window.ARCO_LICENSE_TRUST={version:1,keys:{}},window.DOVELA_GUIDED_ROSTER=[{ID:"DEMO01",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Ana",Apellidos:"Martín López"},{ID:"DEMO02",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Bruno",Apellidos:"Alonso Ruiz"},{ID:"DEMO03",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Lola",Apellidos:"Sánchez Díaz"},{ID:"DEMO04",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Hugo",Apellidos:"Romero Gil"},{ID:"DEMO05",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Vega",Apellidos:"García Cano"},{ID:"DEMO06",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Leo",Apellidos:"Muñoz Vega"},{ID:"DEMO07",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Inés",Apellidos:"Torres León"},{ID:"DEMO08",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Mario",Apellidos:"Ramos Soto"},{ID:"DEMO09",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Julia",Apellidos:"Ortega Mora"},{ID:"DEMO10",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Nora",Apellidos:"Navarro Cruz"},{ID:"DEMO11",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Pablo",Apellidos:"Rubio Serra"},{ID:"DEMO12",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Alba",Apellidos:"Castro Marín"}],window.DOVELA_TEMPLATES={convivencia:{version:1,datasetId:"dovela-convivencia-wave1",title:"Informe de relaciones y bienestar",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"attention",label:"Señales de acoso",order:1},{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1},{id:"acoso",sources:[{column:"bullying"}],laterColumns:["fqbullying","stopbullying","conductas","mediador"],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:[],allowSelf:!0,maxOthers:null,relations:[{id:"mention",label:"Mención de acoso"}],labels:[],defaultRelation:"mention",defaultWeight:1},{id:"mediacion",sources:[{column:"mediador",evidenceColumn:"emediador"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!0,maxOthers:null,relations:[{id:"positive",label:"Buena mediación"},{id:"negative",label:"Mala mediación"}],labels:[{input:"Buena mediación",relation:"positive",weight:1},{input:"Muy buena mediación",relation:"positive",weight:2},{input:"Mala mediación",relation:"negative",weight:1},{input:"Muy mala mediación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"acoso_declarado",label:"Declaración de acoso",question:"¿Declara haber sufrido acoso?",type:"categorical",section_id:"attention",order:1,summary:!0,levels:["center","course","class","student"],operation:"self",network:"acoso",options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"acoso_dos_menciones",label:"Dos o más menciones de acoso",question:"¿Cuántos estudiantes reciben dos o más menciones de acoso?",type:"categorical",section_id:"attention",order:2,summary:!0,levels:["center","course","class"],operation:"received_flag",network:"acoso",threshold:2,options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"menciones_acoso",label:"Menciones de compañeros",question:"¿Cuántas personas mencionan que sufre acoso?",type:"scale",section_id:"attention",order:3,summary:!0,levels:["student"],operation:"received",direction:"lower_better",network:"acoso",raw_unit:"personas"},{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"crt",label:"Test de impulsividad",question:"¿Cuántas preguntas ha acertado?",type:"scale",section_id:"additional",order:1,summary:!1,levels:["center","course","class","student"],operation:"correct",direction:"higher_better",raw_unit:"aciertos de 0 a 3",terms:[{id:"carrera",sources:[{column:"carrera1",routeColumn:"dia",routeValue:"Par"},{column:"carrera2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["2","2º","2ª","2°","segundo","segunda"]},{id:"emilia",sources:[{column:"emilia1",routeColumn:"dia",routeValue:"Par"},{column:"emilia2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["Emilia","Se llama Emilia","La tercera hija se llama Emilia"]},{id:"library",sources:[{column:"library1",routeColumn:"dia",routeValue:"Par"},{column:"library2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["47","47 días","día 47","el día 47"]}]},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"mediacion_recibida",label:"Buenas mediaciones recibidas",question:"¿Cuántas personas indican una buena mediación?",type:"scale",section_id:"additional",order:3,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"mediacion",relation:"positive",raw_unit:"personas"},{id:"mediacion_negativa_recibida",label:"Malas mediaciones recibidas",question:"¿Cuántas personas indican una mala mediación?",type:"scale",section_id:"additional",order:4,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"mediacion",relation:"negative",raw_unit:"personas"},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"}]},esencial:{version:1,datasetId:"dovela-convivencia-wave1",title:"Una primera mirada",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]}]},isat:{version:1,datasetId:"dovela-isat-t1",title:"Bienestar y adaptación universitaria",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"},{id:"dificultad",label:"Dificultades académicas",question:"Dificultades académicas ¿Qué indican las respuestas?",type:"categorical",section_id:"additional",order:6,summary:!1,levels:["center","course","class","student"],operation:"category",terms:[{id:"respuesta",sources:[{column:"dificultad"}],stripPrefix:!0,map:[{input:"Sí",output:"si"},{input:"No",output:"no"}]}],options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"continuidad",label:"Continuidad de los estudios",question:"Continuidad de los estudios ¿Qué indican las respuestas?",type:"categorical",section_id:"additional",order:6,summary:!1,levels:["center","course","class","student"],operation:"category",terms:[{id:"respuesta",sources:[{column:"abandono"}],stripPrefix:!0,map:[{input:"No",output:"no"},{input:"Sí, alguna vez",output:"alguna_vez"},{input:"Sí, varias veces",output:"varias_veces"},{input:"Sí, lo estoy considerando actualmente",output:"actualmente"}]}],options:[{id:"no",label:"No"},{id:"alguna_vez",label:"Sí, alguna vez"},{id:"varias_veces",label:"Sí, varias veces"},{id:"actualmente",label:"Sí, lo estoy considerando actualmente"}]}]}},window.DOVELA_PRESET={version:1,datasetId:"dovela-convivencia-wave1",title:"Informe de relaciones y bienestar",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"attention",label:"Señales de acoso",order:1},{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1},{id:"acoso",sources:[{column:"bullying"}],laterColumns:["fqbullying","stopbullying","conductas","mediador"],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:[],allowSelf:!0,maxOthers:null,relations:[{id:"mention",label:"Mención de acoso"}],labels:[],defaultRelation:"mention",defaultWeight:1},{id:"mediacion",sources:[{column:"mediador",evidenceColumn:"emediador"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!0,maxOthers:null,relations:[{id:"positive",label:"Buena mediación"},{id:"negative",label:"Mala mediación"}],labels:[{input:"Buena mediación",relation:"positive",weight:1},{input:"Muy buena mediación",relation:"positive",weight:2},{input:"Mala mediación",relation:"negative",weight:1},{input:"Muy mala mediación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"acoso_declarado",label:"Declaración de acoso",question:"¿Declara haber sufrido acoso?",type:"categorical",section_id:"attention",order:1,summary:!0,levels:["center","course","class","student"],operation:"self",network:"acoso",options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"acoso_dos_menciones",label:"Dos o más menciones de acoso",question:"¿Cuántos estudiantes reciben dos o más menciones de acoso?",type:"categorical",section_id:"attention",order:2,summary:!0,levels:["center","course","class"],operation:"received_flag",network:"acoso",threshold:2,options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"menciones_acoso",label:"Menciones de compañeros",question:"¿Cuántas personas mencionan que sufre acoso?",type:"scale",section_id:"attention",order:3,summary:!0,levels:["student"],operation:"received",direction:"lower_better",network:"acoso",raw_unit:"personas"},{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"crt",label:"Test de impulsividad",question:"¿Cuántas preguntas ha acertado?",type:"scale",section_id:"additional",order:1,summary:!1,levels:["center","course","class","student"],operation:"correct",direction:"higher_better",raw_unit:"aciertos de 0 a 3",terms:[{id:"carrera",sources:[{column:"carrera1",routeColumn:"dia",routeValue:"Par"},{column:"carrera2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["2","2º","2ª","2°","segundo","segunda"]},{id:"emilia",sources:[{column:"emilia1",routeColumn:"dia",routeValue:"Par"},{column:"emilia2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["Emilia","Se llama Emilia","La tercera hija se llama Emilia"]},{id:"library",sources:[{column:"library1",routeColumn:"dia",routeValue:"Par"},{column:"library2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["47","47 días","día 47","el día 47"]}]},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"mediacion_recibida",label:"Buenas mediaciones recibidas",question:"¿Cuántas personas indican una buena mediación?",type:"scale",section_id:"additional",order:3,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"mediacion",relation:"positive",raw_unit:"personas"},{id:"mediacion_negativa_recibida",label:"Malas mediaciones recibidas",question:"¿Cuántas personas indican una mala mediación?",type:"scale",section_id:"additional",order:4,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"mediacion",relation:"negative",raw_unit:"personas"},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"}]},window.DOVELA_DEMO={sheetName:"Users",headers:["Usuario Id","Alumno Id","Estudio","Curso","Grupo","Sexo","Año","Ruta","start","privacy","edia","dia","idia","eredes1","iredes1","redes1","carrera1","icarrera1","emilia1","iemilia1","library1","ilibrary1","ebeliefs1","ibeliefs1","beliefs1","egeneral","general","igeneral","efun","fun","ifun","ealone","alone","ialone","epopular","ipopular","popular","ecentral","icentral","central","siblings","isiblings","brothers","sisters","ibrothersisters","posicion","iposicion","emes","mes","imes","ebullying","ibullying","emalestar","imalestar","bullying","fqbullying","stopbullying","conductas","emediador","imediador","mediador","ebeliefs2","ibeliefs2","beliefs2","carrera2","icarrera2","emilia2","iemilia2","library2","ilibrary2","eredes2","iredes2","redes2","end"],rows:[{"Usuario Id":"D701-001","Alumno Id":"1ESOA01",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-002 (Muy buena relación) | D701-003 (Buena relación) | D701-004 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-002 (Muy buena relación) | D701-003 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-001 | D701-002 | D701-003 | D701-004 | D701-005 | D701-006 | D701-007 | D701-008 | D701-009 | D701-010 | D701-011 | D701-012 | D701-013 | D701-014 | D701-015 | D701-016 | D701-017",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-002","Alumno Id":"1ESOA02",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-003 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-003 (Muy buena relación) | D701-004 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-003 (Muy buena relación) | D701-004 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-003","Alumno Id":"1ESOA03",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-004 (Muy buena relación) | D701-005 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-004 (Muy buena relación) | D701-005 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-004 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-004","Alumno Id":"1ESOA04",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-005 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-005 (Muy buena relación) | D701-006 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-005 (Muy buena relación) | D701-006 (Buena relación) | D701-001 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-005","Alumno Id":"1ESOA05",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-006 (Muy buena relación) | D701-001 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-006 (Muy buena relación) | D701-001 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-006 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-006","Alumno Id":"1ESOA06",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-001 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-001 (Muy buena relación) | D701-002 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-001 (Muy buena relación) | D701-002 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-007","Alumno Id":"1ESOB01",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-008 (Muy buena relación) | D701-009 (Buena relación) | D701-010 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-008 (Muy buena relación) | D701-009 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-008 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-008","Alumno Id":"1ESOB02",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-009 (Muy buena relación) | D701-010 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-009 (Muy buena relación) | D701-010 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-009","Alumno Id":"1ESOB03",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-010 (Muy buena relación) | D701-011 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-010 (Muy buena relación) | D701-011 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-010 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-010","Alumno Id":"1ESOB04",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-010",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-011 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-011 (Muy buena relación) | D701-012 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-011 (Muy buena relación) | D701-012 (Buena relación) | D701-007 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-011","Alumno Id":"1ESOB05",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-012 (Muy buena relación) | D701-007 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-012 (Muy buena relación) | D701-007 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-012 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-012","Alumno Id":"1ESOB06",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> Nadie",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-007 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-007 (Muy buena relación) | D701-008 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-007 (Muy buena relación) | D701-008 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-013","Alumno Id":"2ESOA01",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-014 (Muy buena relación) | D701-015 (Buena relación) | D701-016 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-014 (Muy buena relación) | D701-015 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-014 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-014","Alumno Id":"2ESOA02",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-015 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-015 (Muy buena relación) | D701-016 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-015 (Muy buena relación) | D701-016 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-015","Alumno Id":"2ESOA03",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-016 (Muy buena relación) | D701-017 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-016 (Muy buena relación) | D701-017 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-016","Alumno Id":"2ESOA04",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-017 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-017 (Muy buena relación) | D701-018 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-017 (Muy buena relación) | D701-018 (Buena relación) | D701-013 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-017","Alumno Id":"2ESOA05",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-018 (Muy buena relación) | D701-013 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-018 (Muy buena relación) | D701-013 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-018 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-018","Alumno Id":"2ESOA06",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-013 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-013 (Muy buena relación) | D701-014 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-013 (Muy buena relación) | D701-014 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-019","Alumno Id":"2ESOB01",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-020 (Muy buena relación) | D701-021 (Buena relación) | D701-022 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-020 (Muy buena relación) | D701-021 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-020 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-020","Alumno Id":"2ESOB02",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-021 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-021 (Muy buena relación) | D701-022 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-021 (Muy buena relación) | D701-022 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-021","Alumno Id":"2ESOB03",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-022 (Error en relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-022 (Muy buena relación) | D701-023 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-022 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-022","Alumno Id":"2ESOB04",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-023 (Muy buena relación) | D701-024 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-023","Alumno Id":"2ESOB05",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-024 (Muy buena relación) | D701-019 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-024 (Muy buena relación) | D701-019 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-024 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D701-024","Alumno Id":"2ESOB06",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"",privacy:"",edia:"",dia:"",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"",general:"",igeneral:"",efun:"",fun:"",ifun:"",ealone:"",alone:"",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"",emediador:"",imediador:"",mediador:"",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D702-001","Alumno Id":"1ESOA01",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-002 (Muy buena relación) | D702-003 (Buena relación) | D702-004 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-002 (Muy buena relación) | D702-003 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-001 | D702-002 | D702-003 | D702-004 | D702-005 | D702-006 | D702-007 | D702-008 | D702-009 | D702-010 | D702-011 | D702-012 | D702-013 | D702-014 | D702-015 | D702-016 | D702-017",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-002","Alumno Id":"1ESOA02",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-003 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-003 (Muy buena relación) | D702-004 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-003 (Muy buena relación) | D702-004 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-003","Alumno Id":"1ESOA03",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-004 (Muy buena relación) | D702-005 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-004 (Muy buena relación) | D702-005 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-004 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-004","Alumno Id":"1ESOA04",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-005 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-005 (Muy buena relación) | D702-006 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-005 (Muy buena relación) | D702-006 (Buena relación) | D702-001 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-005","Alumno Id":"1ESOA05",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-006 (Muy buena relación) | D702-001 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-006 (Muy buena relación) | D702-001 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-006 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-006","Alumno Id":"1ESOA06",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-001 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-001 (Muy buena relación) | D702-002 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-001 (Muy buena relación) | D702-002 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-007","Alumno Id":"1ESOB01",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-008 (Muy buena relación) | D702-009 (Buena relación) | D702-010 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-008 (Muy buena relación) | D702-009 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-008 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-008","Alumno Id":"1ESOB02",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-009 (Muy buena relación) | D702-010 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-009 (Muy buena relación) | D702-010 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-009","Alumno Id":"1ESOB03",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-010 (Muy buena relación) | D702-011 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-010 (Muy buena relación) | D702-011 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-010 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-010","Alumno Id":"1ESOB04",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-010",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-011 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-011 (Muy buena relación) | D702-012 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-011 (Muy buena relación) | D702-012 (Buena relación) | D702-007 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-011","Alumno Id":"1ESOB05",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-012 (Muy buena relación) | D702-007 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-012 (Muy buena relación) | D702-007 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-012 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-012","Alumno Id":"1ESOB06",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> Nadie",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-007 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-007 (Muy buena relación) | D702-008 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-007 (Muy buena relación) | D702-008 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-013","Alumno Id":"2ESOA01",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-014 (Muy buena relación) | D702-015 (Buena relación) | D702-016 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-014 (Muy buena relación) | D702-015 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-014 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-014","Alumno Id":"2ESOA02",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-015 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-015 (Muy buena relación) | D702-016 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-015 (Muy buena relación) | D702-016 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-015","Alumno Id":"2ESOA03",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-016 (Muy buena relación) | D702-017 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-016 (Muy buena relación) | D702-017 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-016","Alumno Id":"2ESOA04",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-017 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-017 (Muy buena relación) | D702-018 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-017 (Muy buena relación) | D702-018 (Buena relación) | D702-013 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-017","Alumno Id":"2ESOA05",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-018 (Muy buena relación) | D702-013 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-018 (Muy buena relación) | D702-013 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-018 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-018","Alumno Id":"2ESOA06",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-013 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-013 (Muy buena relación) | D702-014 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-013 (Muy buena relación) | D702-014 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-019","Alumno Id":"2ESOB01",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-020 (Muy buena relación) | D702-021 (Buena relación) | D702-022 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-020 (Muy buena relación) | D702-021 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-020 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-020","Alumno Id":"2ESOB02",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-021 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-021 (Muy buena relación) | D702-022 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-021 (Muy buena relación) | D702-022 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-021","Alumno Id":"2ESOB03",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-022 (Error en relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-022 (Muy buena relación) | D702-023 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-022 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-022","Alumno Id":"2ESOB04",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-023 (Muy buena relación) | D702-024 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-023","Alumno Id":"2ESOB05",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-024 (Muy buena relación) | D702-019 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-024 (Muy buena relación) | D702-019 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-024 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D702-024","Alumno Id":"2ESOB06",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"",privacy:"",edia:"",dia:"",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"",general:"",igeneral:"",efun:"",fun:"",ifun:"",ealone:"",alone:"",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"",emediador:"",imediador:"",mediador:"",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""}]},window.DOVELA_CLAVE={html:`<!doctype html>
+window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Profesional",status:"edición local para revisión",date:"2026-11-23",engineVersion:"1.2.0-coverage.2",dataSchemas:["1.0.0","1.1.0","1.2.0","1.3.0"],salmer:"HTML estático de demostración y servidor local para encuestas, accesos y exportación. El juego por parejas requiere un servicio Empirica.",license:"anual por centro, firmada localmente; CLAVE conserva la lectura",pdfPassword:"clave aleatoria independiente de 128 bits por consulta",watermark:"sin marcas visibles",persistence:!1,physicalDevicesVerified:!1,externalSecurityReview:!1,commercialRightsConfirmed:!1,legalTerms:"2026-10-28-borrador-2",salmerServer:{versionSource:"salmer/empirica/package.json",state:"local-synthetic",persistence:"SQLite en servidor; no encuestas ni claves persistentes en navegador"},review:"Cobertura de redes por informantes elegibles y válidos, referencias de puntuación y PDF con clave independiente.",buildId:"7c475af48763886c"},window.ARCO_LICENSE_TRUST={version:1,keys:{}},window.DOVELA_GUIDED_ROSTER=[{ID:"DEMO01",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Ana",Apellidos:"Martín López"},{ID:"DEMO02",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Bruno",Apellidos:"Alonso Ruiz"},{ID:"DEMO03",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Lola",Apellidos:"Sánchez Díaz"},{ID:"DEMO04",Centro:"6701",Curso:"1.º ESO",Clase:"A",Nombre:"Hugo",Apellidos:"Romero Gil"},{ID:"DEMO05",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Vega",Apellidos:"García Cano"},{ID:"DEMO06",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Leo",Apellidos:"Muñoz Vega"},{ID:"DEMO07",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Inés",Apellidos:"Torres León"},{ID:"DEMO08",Centro:"6701",Curso:"1.º ESO",Clase:"B",Nombre:"Mario",Apellidos:"Ramos Soto"},{ID:"DEMO09",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Julia",Apellidos:"Ortega Mora"},{ID:"DEMO10",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Nora",Apellidos:"Navarro Cruz"},{ID:"DEMO11",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Pablo",Apellidos:"Rubio Serra"},{ID:"DEMO12",Centro:"6701",Curso:"1.º ESO",Clase:"C",Nombre:"Alba",Apellidos:"Castro Marín"}],window.DOVELA_TEMPLATES={convivencia:{version:1,datasetId:"dovela-convivencia-wave1",title:"Informe de relaciones y bienestar",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"attention",label:"Señales de acoso",order:1},{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1},{id:"acoso",sources:[{column:"bullying"}],laterColumns:["fqbullying","stopbullying","conductas","mediador"],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:[],allowSelf:!0,maxOthers:null,relations:[{id:"mention",label:"Mención de acoso"}],labels:[],defaultRelation:"mention",defaultWeight:1},{id:"mediacion",sources:[{column:"mediador",evidenceColumn:"emediador"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!0,maxOthers:null,relations:[{id:"positive",label:"Buena mediación"},{id:"negative",label:"Mala mediación"}],labels:[{input:"Buena mediación",relation:"positive",weight:1},{input:"Muy buena mediación",relation:"positive",weight:2},{input:"Mala mediación",relation:"negative",weight:1},{input:"Muy mala mediación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"acoso_declarado",label:"Declaración de acoso",question:"¿Declara haber sufrido acoso?",type:"categorical",section_id:"attention",order:1,summary:!0,levels:["center","course","class","student"],operation:"self",network:"acoso",options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"acoso_dos_menciones",label:"Dos o más menciones de acoso",question:"¿Cuántos estudiantes reciben dos o más menciones de acoso?",type:"categorical",section_id:"attention",order:2,summary:!0,levels:["center","course","class"],operation:"received_flag",network:"acoso",threshold:2,options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"menciones_acoso",label:"Menciones de compañeros",question:"¿Cuántas personas mencionan que sufre acoso?",type:"scale",section_id:"attention",order:3,summary:!0,levels:["student"],operation:"received",direction:"lower_better",network:"acoso",raw_unit:"personas"},{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"crt",label:"Test de impulsividad",question:"¿Cuántas preguntas ha acertado?",type:"scale",section_id:"additional",order:1,summary:!1,levels:["center","course","class","student"],operation:"correct",direction:"higher_better",raw_unit:"aciertos de 0 a 3",terms:[{id:"carrera",sources:[{column:"carrera1",routeColumn:"dia",routeValue:"Par"},{column:"carrera2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["2","2º","2ª","2°","segundo","segunda"]},{id:"emilia",sources:[{column:"emilia1",routeColumn:"dia",routeValue:"Par"},{column:"emilia2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["Emilia","Se llama Emilia","La tercera hija se llama Emilia"]},{id:"library",sources:[{column:"library1",routeColumn:"dia",routeValue:"Par"},{column:"library2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["47","47 días","día 47","el día 47"]}]},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"mediacion_recibida",label:"Buenas mediaciones recibidas",question:"¿Cuántas personas indican una buena mediación?",type:"scale",section_id:"additional",order:3,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"mediacion",relation:"positive",raw_unit:"personas"},{id:"mediacion_negativa_recibida",label:"Malas mediaciones recibidas",question:"¿Cuántas personas indican una mala mediación?",type:"scale",section_id:"additional",order:4,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"mediacion",relation:"negative",raw_unit:"personas"},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"}]},aula:{version:1,datasetId:"arco-red-aula",title:"Red del aula",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"attention",label:"Señales de acoso",order:1},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1},{id:"acoso",sources:[{column:"bullying"}],laterColumns:["fqbullying","stopbullying","conductas","mediador"],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:[],allowSelf:!0,maxOthers:null,relations:[{id:"mention",label:"Mención de acoso"}],labels:[],defaultRelation:"mention",defaultWeight:1},{id:"mediacion",sources:[{column:"mediador",evidenceColumn:"emediador"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!0,maxOthers:null,relations:[{id:"positive",label:"Buena mediación"},{id:"negative",label:"Mala mediación"}],labels:[{input:"Buena mediación",relation:"positive",weight:1},{input:"Muy buena mediación",relation:"positive",weight:2},{input:"Mala mediación",relation:"negative",weight:1},{input:"Muy mala mediación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"acoso_declarado",label:"Declaración de acoso",question:"¿Declara haber sufrido acoso?",type:"categorical",section_id:"attention",order:1,summary:!0,levels:["center","course","class","student"],operation:"self",network:"acoso",options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"},{id:"red_acoso",label:"Menciones de posible acoso",question:"¿Quién recibe menciones de posible acoso?",type:"network",section_id:"additional",order:6,summary:!1,levels:["class"],operation:"network",network:"acoso"},{id:"red_mediacion",label:"Nominaciones de mediación",question:"¿A quién nombran para mediar?",type:"network",section_id:"additional",order:7,summary:!1,levels:["class"],operation:"network",network:"mediacion"}]},esencial:{version:1,datasetId:"dovela-convivencia-wave1",title:"Una primera mirada",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]}]},isat:{version:1,datasetId:"dovela-isat-t1",title:"Bienestar y adaptación universitaria",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"},{id:"dificultad",label:"Dificultades académicas",question:"Dificultades académicas ¿Qué indican las respuestas?",type:"categorical",section_id:"additional",order:6,summary:!1,levels:["center","course","class","student"],operation:"category",terms:[{id:"respuesta",sources:[{column:"dificultad"}],stripPrefix:!0,map:[{input:"Sí",output:"si"},{input:"No",output:"no"}]}],options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"continuidad",label:"Continuidad de los estudios",question:"Continuidad de los estudios ¿Qué indican las respuestas?",type:"categorical",section_id:"additional",order:6,summary:!1,levels:["center","course","class","student"],operation:"category",terms:[{id:"respuesta",sources:[{column:"abandono"}],stripPrefix:!0,map:[{input:"No",output:"no"},{input:"Sí, alguna vez",output:"alguna_vez"},{input:"Sí, varias veces",output:"varias_veces"},{input:"Sí, lo estoy considerando actualmente",output:"actualmente"}]}],options:[{id:"no",label:"No"},{id:"alguna_vez",label:"Sí, alguna vez"},{id:"varias_veces",label:"Sí, varias veces"},{id:"actualmente",label:"Sí, lo estoy considerando actualmente"}]}]}},window.DOVELA_PRESET={version:1,datasetId:"dovela-convivencia-wave1",title:"Informe de relaciones y bienestar",synthetic:!1,period:{id:"2026-10",label:"Octubre de 2026"},identity:{id:"Usuario Id",displayCode:"Alumno Id",name:"",surname:"",labelMode:"code"},hierarchy:[{id:"center",label:"Centro",column:"Estudio",prefix:"Centro "},{id:"course",label:"Curso",column:"Curso",prefix:""},{id:"class",label:"Clase",column:"Grupo",prefix:"Clase "}],sections:[{id:"attention",label:"Señales de acoso",order:1},{id:"wellbeing",label:"Bienestar",order:2},{id:"relations",label:"Relaciones",order:3},{id:"additional",label:"Información complementaria",order:4}],networks:[{id:"relaciones",sources:[{column:"redes1",routeColumn:"dia",routeValue:"Par",evidenceColumn:"eredes1"},{column:"redes2",routeColumn:"dia",routeValue:"Impar",evidenceColumn:"eredes2"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!1,maxOthers:null,relations:[{id:"positive",label:"Buena relación"},{id:"negative",label:"Mala relación"}],labels:[{input:"Buena relación",relation:"positive",weight:1},{input:"Muy buena relación",relation:"positive",weight:2},{input:"Mala relación",relation:"negative",weight:1},{input:"Muy mala relación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1},{id:"acoso",sources:[{column:"bullying"}],laterColumns:["fqbullying","stopbullying","conductas","mediador"],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:[],allowSelf:!0,maxOthers:null,relations:[{id:"mention",label:"Mención de acoso"}],labels:[],defaultRelation:"mention",defaultWeight:1},{id:"mediacion",sources:[{column:"mediador",evidenceColumn:"emediador"}],laterColumns:[],noneValues:["Nadie","Ninguno","Ninguna"],invalidLabels:["Error en relación"],allowSelf:!0,maxOthers:null,relations:[{id:"positive",label:"Buena mediación"},{id:"negative",label:"Mala mediación"}],labels:[{input:"Buena mediación",relation:"positive",weight:1},{input:"Muy buena mediación",relation:"positive",weight:2},{input:"Mala mediación",relation:"negative",weight:1},{input:"Muy mala mediación",relation:"negative",weight:2}],defaultRelation:"",defaultWeight:1}],indicators:[{id:"acoso_declarado",label:"Declaración de acoso",question:"¿Declara haber sufrido acoso?",type:"categorical",section_id:"attention",order:1,summary:!0,levels:["center","course","class","student"],operation:"self",network:"acoso",options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"acoso_dos_menciones",label:"Dos o más menciones de acoso",question:"¿Cuántos estudiantes reciben dos o más menciones de acoso?",type:"categorical",section_id:"attention",order:2,summary:!0,levels:["center","course","class"],operation:"received_flag",network:"acoso",threshold:2,options:[{id:"si",label:"Sí"},{id:"no",label:"No"}]},{id:"menciones_acoso",label:"Menciones de compañeros",question:"¿Cuántas personas mencionan que sufre acoso?",type:"scale",section_id:"attention",order:3,summary:!0,levels:["student"],operation:"received",direction:"lower_better",network:"acoso",raw_unit:"personas"},{id:"bienestar",label:"Bienestar",question:"¿Cómo ha sido su bienestar?",type:"scale",section_id:"wellbeing",order:1,summary:!0,levels:["center","course","class","student"],operation:"sum",direction:"higher_better",raw_unit:"puntos de 0 a 12",terms:[{id:"centro",sources:[{column:"general"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"diversion",sources:[{column:"fun"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],min:0,max:4},{id:"soledad",sources:[{column:"alone"}],stripPrefix:!0,map:[{input:"Nunca",output:0},{input:"Casi nunca",output:1},{input:"Algunas veces",output:2},{input:"Casi siempre",output:3},{input:"Siempre",output:4}],reverse:!0,min:0,max:4}]},{id:"buenas_recibidas",label:"Buenas relaciones recibidas",question:"¿Cuántas personas indican una buena relación?",type:"scale",section_id:"relations",order:1,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"relaciones",relation:"positive",raw_unit:"personas"},{id:"malas_recibidas",label:"Malas relaciones recibidas",question:"¿Cuántas personas indican una mala relación?",type:"scale",section_id:"relations",order:2,summary:!0,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"relaciones",relation:"negative",raw_unit:"personas"},{id:"crt",label:"Test de impulsividad",question:"¿Cuántas preguntas ha acertado?",type:"scale",section_id:"additional",order:1,summary:!1,levels:["center","course","class","student"],operation:"correct",direction:"higher_better",raw_unit:"aciertos de 0 a 3",terms:[{id:"carrera",sources:[{column:"carrera1",routeColumn:"dia",routeValue:"Par"},{column:"carrera2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["2","2º","2ª","2°","segundo","segunda"]},{id:"emilia",sources:[{column:"emilia1",routeColumn:"dia",routeValue:"Par"},{column:"emilia2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["Emilia","Se llama Emilia","La tercera hija se llama Emilia"]},{id:"library",sources:[{column:"library1",routeColumn:"dia",routeValue:"Par"},{column:"library2",routeColumn:"dia",routeValue:"Impar"}],stripPrefix:!0,correct:["47","47 días","día 47","el día 47"]}]},{id:"participacion",label:"Participación",question:"¿Ha respondido al cuestionario?",type:"categorical",section_id:"additional",order:2,summary:!1,levels:["center","course","class","student"],operation:"participation",terms:[{id:"start",sources:[{column:"start"}],stripPrefix:!0},{id:"end",sources:[{column:"end"}],stripPrefix:!0}],options:[{id:"completa",label:"Respuesta completa"},{id:"parcial",label:"Respuesta parcial"},{id:"sin_respuesta",label:"Sin respuesta"}]},{id:"mediacion_recibida",label:"Buenas mediaciones recibidas",question:"¿Cuántas personas indican una buena mediación?",type:"scale",section_id:"additional",order:3,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"higher_better",network:"mediacion",relation:"positive",raw_unit:"personas"},{id:"mediacion_negativa_recibida",label:"Malas mediaciones recibidas",question:"¿Cuántas personas indican una mala mediación?",type:"scale",section_id:"additional",order:4,summary:!1,levels:["center","course","class","student"],operation:"received",direction:"lower_better",network:"mediacion",relation:"negative",raw_unit:"personas"},{id:"relaciones",label:"Red de relaciones",question:"¿Cómo se relacionan los estudiantes?",type:"network",section_id:"additional",order:5,summary:!1,levels:["center","course","class","student"],operation:"network",network:"relaciones"}]},window.DOVELA_DEMO={sheetName:"Users",headers:["Usuario Id","Alumno Id","Estudio","Curso","Grupo","Sexo","Año","Ruta","start","privacy","edia","dia","idia","eredes1","iredes1","redes1","carrera1","icarrera1","emilia1","iemilia1","library1","ilibrary1","ebeliefs1","ibeliefs1","beliefs1","egeneral","general","igeneral","efun","fun","ifun","ealone","alone","ialone","epopular","ipopular","popular","ecentral","icentral","central","siblings","isiblings","brothers","sisters","ibrothersisters","posicion","iposicion","emes","mes","imes","ebullying","ibullying","emalestar","imalestar","bullying","fqbullying","stopbullying","conductas","emediador","imediador","mediador","ebeliefs2","ibeliefs2","beliefs2","carrera2","icarrera2","emilia2","iemilia2","library2","ilibrary2","eredes2","iredes2","redes2","end"],rows:[{"Usuario Id":"D701-001","Alumno Id":"1ESOA01",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-002 (Muy buena relación) | D701-003 (Buena relación) | D701-004 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-002 (Muy buena relación) | D701-003 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-001 | D701-002 | D701-003 | D701-004 | D701-005 | D701-006 | D701-007 | D701-008 | D701-009 | D701-010 | D701-011 | D701-012 | D701-013 | D701-014 | D701-015 | D701-016 | D701-017",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-002","Alumno Id":"1ESOA02",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-003 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-003 (Muy buena relación) | D701-004 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-003 (Muy buena relación) | D701-004 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-003","Alumno Id":"1ESOA03",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-004 (Muy buena relación) | D701-005 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-004 (Muy buena relación) | D701-005 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-004 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-004","Alumno Id":"1ESOA04",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-005 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-005 (Muy buena relación) | D701-006 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-005 (Muy buena relación) | D701-006 (Buena relación) | D701-001 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-005","Alumno Id":"1ESOA05",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-006 (Muy buena relación) | D701-001 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-006 (Muy buena relación) | D701-001 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-006 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-006","Alumno Id":"1ESOA06",Estudio:"6701",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-001 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-001 (Muy buena relación) | D701-002 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-001 (Muy buena relación) | D701-002 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-007","Alumno Id":"1ESOB01",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-008 (Muy buena relación) | D701-009 (Buena relación) | D701-010 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-008 (Muy buena relación) | D701-009 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-008 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-008","Alumno Id":"1ESOB02",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-009 (Muy buena relación) | D701-010 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-009 (Muy buena relación) | D701-010 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-009","Alumno Id":"1ESOB03",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-010 (Muy buena relación) | D701-011 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-010 (Muy buena relación) | D701-011 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-010 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-010","Alumno Id":"1ESOB04",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D701-010",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-011 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-011 (Muy buena relación) | D701-012 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-011 (Muy buena relación) | D701-012 (Buena relación) | D701-007 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-011","Alumno Id":"1ESOB05",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-012 (Muy buena relación) | D701-007 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-012 (Muy buena relación) | D701-007 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-012 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-012","Alumno Id":"1ESOB06",Estudio:"6701",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> Nadie",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-007 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-007 (Muy buena relación) | D701-008 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-007 (Muy buena relación) | D701-008 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-013","Alumno Id":"2ESOA01",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-014 (Muy buena relación) | D701-015 (Buena relación) | D701-016 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-014 (Muy buena relación) | D701-015 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-014 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-014","Alumno Id":"2ESOA02",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-015 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-015 (Muy buena relación) | D701-016 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-015 (Muy buena relación) | D701-016 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-015","Alumno Id":"2ESOA03",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-016 (Muy buena relación) | D701-017 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-016 (Muy buena relación) | D701-017 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-016","Alumno Id":"2ESOA04",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-017 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-017 (Muy buena relación) | D701-018 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-017 (Muy buena relación) | D701-018 (Buena relación) | D701-013 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-017","Alumno Id":"2ESOA05",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-018 (Muy buena relación) | D701-013 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-018 (Muy buena relación) | D701-013 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-018 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-018","Alumno Id":"2ESOA06",Estudio:"6701",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-013 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-013 (Muy buena relación) | D701-014 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-013 (Muy buena relación) | D701-014 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-019","Alumno Id":"2ESOB01",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-020 (Muy buena relación) | D701-021 (Buena relación) | D701-022 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-020 (Muy buena relación) | D701-021 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-020 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-020","Alumno Id":"2ESOB02",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-021 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-021 (Muy buena relación) | D701-022 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D701-021 (Muy buena relación) | D701-022 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-021","Alumno Id":"2ESOB03",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-022 (Error en relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-022 (Muy buena relación) | D701-023 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-022 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-022","Alumno Id":"2ESOB04",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D701-023 (Muy buena relación) | D701-024 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D701-023","Alumno Id":"2ESOB05",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D701-024 (Muy buena relación) | D701-019 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D701-024 (Muy buena relación) | D701-019 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D701-024 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D701-024","Alumno Id":"2ESOB06",Estudio:"6701",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"",privacy:"",edia:"",dia:"",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"",general:"",igeneral:"",efun:"",fun:"",ifun:"",ealone:"",alone:"",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"",emediador:"",imediador:"",mediador:"",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D702-001","Alumno Id":"1ESOA01",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-002 (Muy buena relación) | D702-003 (Buena relación) | D702-004 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-002 (Muy buena relación) | D702-003 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-001 | D702-002 | D702-003 | D702-004 | D702-005 | D702-006 | D702-007 | D702-008 | D702-009 | D702-010 | D702-011 | D702-012 | D702-013 | D702-014 | D702-015 | D702-016 | D702-017",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-002","Alumno Id":"1ESOA02",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-003 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-003 (Muy buena relación) | D702-004 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-003 (Muy buena relación) | D702-004 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-003","Alumno Id":"1ESOA03",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-004 (Muy buena relación) | D702-005 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-004 (Muy buena relación) | D702-005 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-004 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-004","Alumno Id":"1ESOA04",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-003",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-005 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-005 (Muy buena relación) | D702-006 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-005 (Muy buena relación) | D702-006 (Buena relación) | D702-001 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-005","Alumno Id":"1ESOA05",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-006 (Muy buena relación) | D702-001 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-006 (Muy buena relación) | D702-001 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-006 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-006","Alumno Id":"1ESOA06",Estudio:"6702",Curso:"1º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-001 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-001 (Muy buena relación) | D702-002 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-001 (Muy buena relación) | D702-002 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-007","Alumno Id":"1ESOB01",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-008 (Muy buena relación) | D702-009 (Buena relación) | D702-010 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-008 (Muy buena relación) | D702-009 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-008",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-008 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-008","Alumno Id":"1ESOB02",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-009 (Muy buena relación) | D702-010 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-009 (Muy buena relación) | D702-010 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-009","Alumno Id":"1ESOB03",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-010 (Muy buena relación) | D702-011 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-010 (Muy buena relación) | D702-011 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-010 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-010","Alumno Id":"1ESOB04",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> D702-010",fqbullying:"2026-10-21 09:00:00 -> Dos o tres veces al mes",stopbullying:"2026-10-21 09:00:00 -> Difícil",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-011 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-011 (Muy buena relación) | D702-012 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-011 (Muy buena relación) | D702-012 (Buena relación) | D702-007 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-011","Alumno Id":"1ESOB05",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-012 (Muy buena relación) | D702-007 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-012 (Muy buena relación) | D702-007 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-012 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-012","Alumno Id":"1ESOB06",Estudio:"6702",Curso:"1º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"2026-10-21 09:00:00 -> Nadie",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-007 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-007 (Muy buena relación) | D702-008 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-007 (Muy buena relación) | D702-008 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-013","Alumno Id":"2ESOA01",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-014 (Muy buena relación) | D702-015 (Buena relación) | D702-016 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-014 (Muy buena relación) | D702-015 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-014 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-014","Alumno Id":"2ESOA02",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-015 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-015 (Muy buena relación) | D702-016 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-015 (Muy buena relación) | D702-016 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-015","Alumno Id":"2ESOA03",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-016 (Muy buena relación) | D702-017 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-016 (Muy buena relación) | D702-017 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-016","Alumno Id":"2ESOA04",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-017 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-017 (Muy buena relación) | D702-018 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-017 (Muy buena relación) | D702-018 (Buena relación) | D702-013 (Mala relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-017","Alumno Id":"2ESOA05",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-018 (Muy buena relación) | D702-013 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-018 (Muy buena relación) | D702-013 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-018 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-018","Alumno Id":"2ESOA06",Estudio:"6702",Curso:"2º ESO",Grupo:"A",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-013 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-013 (Muy buena relación) | D702-014 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-013 (Muy buena relación) | D702-014 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-019","Alumno Id":"2ESOB01",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-020 (Muy buena relación) | D702-021 (Buena relación) | D702-022 (Mala relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-020 (Muy buena relación) | D702-021 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-020 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-020","Alumno Id":"2ESOB02",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi nunca",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Algunas veces",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-021 (Buena mediación)",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-021 (Muy buena relación) | D702-022 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> María",iemilia2:"",library2:"2026-10-21 09:00:00 -> 24",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"2026-10-21 09:00:00 -> D702-021 (Muy buena relación) | D702-022 (Buena relación)",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-021","Alumno Id":"2ESOB03",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-022 (Error en relación)",carrera1:"2026-10-21 09:00:00 -> Segundo",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> Emilia",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-022 (Muy buena relación) | D702-023 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi nunca",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Algunas veces",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Casi siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-022 (Mala mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-022","Alumno Id":"2ESOB04",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Impar",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Algunas veces",igeneral:"",efun:"2026-10-21 09:00:00",fun:"2026-10-21 09:00:00 -> Casi siempre",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Siempre",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> Nadie",ebeliefs2:"2026-10-21 09:00:00",ibeliefs2:"",beliefs2:"2026-10-21 09:00:00 -> D702-023 (Muy buena relación) | D702-024 (Buena relación)",carrera2:"2026-10-21 09:00:00 -> Primero",icarrera2:"",emilia2:"2026-10-21 09:00:00 -> Emilia",iemilia2:"",library2:"2026-10-21 09:00:00 -> 47",ilibrary2:"",eredes2:"2026-10-21 09:00:00",iredes2:"",redes2:"",end:"2026-10-21 09:00:00"},{"Usuario Id":"D702-023","Alumno Id":"2ESOB05",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Hombre",Año:"2013",Ruta:"Encuesta de prueba",start:"2026-10-21 09:00:00",privacy:"2026-10-21 09:00:00 -> Sí",edia:"2026-10-21 09:00:00",dia:"2026-10-21 09:00:00 -> Par",idia:"",eredes1:"2026-10-21 09:00:00",iredes1:"",redes1:"2026-10-21 09:00:00 -> D702-024 (Muy buena relación) | D702-019 (Buena relación)",carrera1:"2026-10-21 09:00:00 -> Primero",icarrera1:"",emilia1:"2026-10-21 09:00:00 -> María",iemilia1:"",library1:"2026-10-21 09:00:00 -> 47",ilibrary1:"",ebeliefs1:"2026-10-21 09:00:00",ibeliefs1:"",beliefs1:"2026-10-21 09:00:00 -> D702-024 (Muy buena relación) | D702-019 (Buena relación)",egeneral:"2026-10-21 09:00:00",general:"2026-10-21 09:00:00 -> Casi siempre",igeneral:"",efun:"2026-10-21 09:00:00",fun:"",ifun:"",ealone:"2026-10-21 09:00:00",alone:"2026-10-21 09:00:00 -> Nunca",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"2026-10-21 09:00:00",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"2026-10-21 09:00:00 -> Ninguna",emediador:"2026-10-21 09:00:00",imediador:"",mediador:"2026-10-21 09:00:00 -> D702-024 (Buena mediación)",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""},{"Usuario Id":"D702-024","Alumno Id":"2ESOB06",Estudio:"6702",Curso:"2º ESO",Grupo:"B",Sexo:"Mujer",Año:"2013",Ruta:"Encuesta de prueba",start:"",privacy:"",edia:"",dia:"",idia:"",eredes1:"",iredes1:"",redes1:"",carrera1:"",icarrera1:"",emilia1:"",iemilia1:"",library1:"",ilibrary1:"",ebeliefs1:"",ibeliefs1:"",beliefs1:"",egeneral:"",general:"",igeneral:"",efun:"",fun:"",ifun:"",ealone:"",alone:"",ialone:"",epopular:"",ipopular:"",popular:"",ecentral:"",icentral:"",central:"",siblings:"",isiblings:"",brothers:"",sisters:"",ibrothersisters:"",posicion:"",iposicion:"",emes:"",mes:"",imes:"",ebullying:"",ibullying:"",emalestar:"",imalestar:"",bullying:"",fqbullying:"",stopbullying:"",conductas:"",emediador:"",imediador:"",mediador:"",ebeliefs2:"",ibeliefs2:"",beliefs2:"",carrera2:"",icarrera2:"",emilia2:"",iemilia2:"",library2:"",ilibrary2:"",eredes2:"",iredes2:"",redes2:"",end:""}]},window.DOVELA_CLAVE={html:`<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
@@ -7,7 +7,52 @@ window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Pr
   <meta name="theme-color" content="#f3f6f7">
   <title>CLAVE · ARCO · V1.00</title>
   <!--STYLE-->
-<meta name="application-version" content="V1.00"><style>.arco-terms{font-size:.9rem;line-height:1.55;color:#354b50;max-width:100%;overflow-wrap:anywhere;margin:.8rem 0}.arco-terms summary{cursor:pointer;min-height:36px;display:list-item;padding:.35rem 0;text-decoration:underline}.arco-terms-check{display:flex!important;align-items:flex-start;gap:.6rem;min-height:44px;font-weight:400!important;margin:.65rem 0}.arco-terms-check input{width:20px!important;min-width:20px;height:20px!important;flex:0 0 20px;margin:.25rem 0 0!important;accent-color:#17666c}.arco-terms h3{font-size:1rem;margin:1rem 0 .2rem}.arco-terms p{margin:.35rem 0 .7rem}.arco-terms :focus-visible{outline:3px solid #17666c;outline-offset:3px}.arco-terms-note{font-size:.85rem;color:#41595c}.arco-terms-box{background:#f4f7f7;border:1px solid #d5e0df;border-radius:12px;padding:.8rem}.arco-terms a{color:#15545b;text-decoration:underline}.pdf-actions .arco-terms{max-width:34rem}</style></head>
+<meta name="application-version" content="V1.00"><style>.arco-terms{font-size:.9rem;line-height:1.55;color:#354b50;max-width:100%;overflow-wrap:anywhere;margin:.8rem 0}.arco-terms summary{cursor:pointer;min-height:36px;display:list-item;padding:.35rem 0;text-decoration:underline}.arco-terms-check{display:flex!important;align-items:flex-start;gap:.6rem;min-height:44px;font-weight:400!important;margin:.65rem 0}.arco-terms-check input{width:20px!important;min-width:20px;height:20px!important;flex:0 0 20px;margin:.25rem 0 0!important;accent-color:#17666c}.arco-terms h3{font-size:1rem;margin:1rem 0 .2rem}.arco-terms p{margin:.35rem 0 .7rem}.arco-terms :focus-visible{outline:3px solid #17666c;outline-offset:3px}.arco-terms-note{font-size:.85rem;color:#41595c}.arco-terms-box{background:#f4f7f7;border:1px solid #d5e0df;border-radius:12px;padding:.8rem}.arco-terms a{color:#15545b;text-decoration:underline}.pdf-actions .arco-terms{max-width:34rem}</style><!--ARCO-ID-HEAD--><style>.arco-language {\r
+  display: inline-flex; align-items: center; flex: 0 0 auto; align-self: center;\r
+  margin-inline-start: auto; gap: 2px; padding: 2px; color: #173c48;\r
+  border: 1px solid #b5c8cb; border-radius: 9px; background: #fff;\r
+  font: 650 12px/1.1 var(--arco-font, "Segoe UI", sans-serif);\r
+}\r
+.arco-language > button {\r
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;\r
+  min-width: 47px; min-height: 36px; width: auto; height: auto; margin: 0; padding: 5px 7px;\r
+  border: 0; border-radius: 6px; background: transparent; color: #2e505a; box-shadow: none;\r
+  cursor: pointer; font: inherit; letter-spacing: 0;\r
+}\r
+.arco-language > button[aria-pressed=true] {background: #195462; color: #fff}\r
+.arco-language > button:focus-visible {outline: 3px solid #07839a; outline-offset: 2px}\r
+.arco-language svg {flex: 0 0 18px; width: 18px; height: 12px; border-radius: 1px; overflow: hidden}\r
+.arco-file {position:relative;display:flex;align-items:center;gap:.6rem;min-height:44px;min-width:0;max-width:100%;margin:.22rem 0;font:inherit}\r
+.arco-file > input[type=file] {position:absolute!important;inset:0;z-index:1;width:100%!important;height:100%!important;min-height:0;margin:0!important;opacity:0;cursor:pointer}\r
+.arco-file-action {display:inline-flex;flex:none;align-items:center;padding:.5rem .7rem;border:1px solid #aebfc2;border-radius:6px;color:#234954;background:#f3f7f7;font-size:.86rem}\r
+.arco-file-name {font-size:.84rem;overflow-wrap:anywhere;min-width:0}\r
+.arco-file:focus-within .arco-file-action {outline:3px solid #07839a;outline-offset:2px}\r
+.arco-file:has(input:disabled){opacity:.6}\r
+.arco-language[hidden],.arco-language-status[hidden]{display:none!important}\r
+.arco-language-status{font-size:.86rem;color:#364f57; margin:6px 12px}\r
+.arco-language-status button{font:inherit;text-decoration:underline;background:none;border:0;color:inherit;cursor:pointer}\r
+@media(min-width:761px){.site-header .arco-language{margin-inline-start:0}}\r
+@media(max-width:760px){\r
+  header:has(> .arco-language),.bar-inner:has(> .arco-language){flex-wrap:wrap;row-gap:6px}\r
+  .arco-language{order:0}\r
+  .arco-language > button{min-height:37px;min-width:39px;padding:4px 5px}\r
+  .arco-language svg{width:15px;flex-basis:15px;height:10px}\r
+  .site-header .arco-language{order:0;margin-inline-start:auto}\r
+  .bar-inner:has(> .arco-language) .actions{order:1}\r
+}\r
+@media(forced-colors:active){.arco-language > button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-3px}}\r
+@media print{.arco-language,.arco-language-status{display:none!important}}\r
+\r
+@media(max-width:760px){\r
+  header.top:has(> .arco-language), header.topbar:has(> .arco-language){\r
+    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;\r
+  }\r
+  header.top > .arco-language, header.topbar > .arco-language{grid-column:2;grid-row:1;justify-self:end}\r
+  header.top > .brand, header.topbar > .brand{grid-column:1;grid-row:1}\r
+  header.top > button, header.topbar > button{grid-column:1 / -1;justify-self:end}\r
+  header.top > .local{grid-column:1 / -1}\r
+}\r
+</style><script type="application/json" id="arco-i18n-data"><!--ARCO-PREVIEW-DICTIONARY--><\/script><!--/ARCO-ID--></head>
 <body>
   <a class="skip-link" href="#main">Ir al contenido</a>
   <header class="topbar">
@@ -21,7 +66,7 @@ window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Pr
 <span>ARCO <small>CLAVE</small></span></button>
     <span class="local-label"><span aria-hidden="true">●</span> Consulta local</span>
     <button id="close-query" class="button quiet" hidden>Cerrar consulta</button>
-  </header>
+  <!--ARCO-ID-SWITCH--><div id="arco-language" class="arco-language" role="group" aria-label="Idioma"><button type="button" lang="es" translate="no" data-arco-lang="es" aria-label="Español" title="Español" aria-pressed="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 30 20"><path fill="#ba1932" d="M0 0h30v20H0z"/><path fill="#ffd24d" d="M0 5h30v10H0z"/></svg>ES</button><button type="button" lang="en-GB" translate="no" data-arco-lang="en" aria-label="English" title="English" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 60 40" preserveAspectRatio="none"><path fill="#234476" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40m0-40L0 40"/><path stroke="#c93b48" stroke-width="2.8" d="m0 0 60 40m0-40L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c93b48" stroke-width="7" d="M30 0v40M0 20h60"/></svg>EN</button></div><!--/ARCO-ID--></header><!--ARCO-ID-STATUS--><p id="arco-language-status" class="arco-language-status" role="status" hidden><span>Idioma no disponible / Language unavailable.</span> <button type="button" data-arco-retry>Reintentar / Retry</button></p><!--/ARCO-ID-->
   <main id="main" tabindex="-1">
     <section id="welcome" class="welcome">
       <div class="welcome-story">
@@ -48,7 +93,7 @@ window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Pr
         </form>
         <p id="open-error" role="alert" class="error" tabindex="-1" hidden></p>
         <p id="open-status" role="status" class="field-help"></p>
-        <div class="demo-entry"><span class="pill">Datos simulados</span><h3>Explora sin archivos</h3><p>Elige un ejemplo para conocer las fichas.</p><div id="example-choices" class="example-choices"></div><details><summary>Demo inicial</summary><button class="button secondary wide" id="demo-button">Explorar demo inicial <span aria-hidden="true">↗</span></button><p class="demo-password">Contraseña: <code>ARCO-DEMO-2026</code></p></details></div>
+        <div class="demo-entry"><span class="pill">Datos simulados</span><h3>Explora sin archivos</h3><p>Elige un ejemplo para conocer las fichas.</p><div id="example-choices" class="example-choices"></div><button id="classroom-example" class="button secondary wide" type="button">Ver la red de 2.º ESO</button><details><summary>Demo inicial</summary><button class="button secondary wide" id="demo-button">Explorar demo inicial <span aria-hidden="true">↗</span></button><p class="demo-password">Contraseña: <code>ARCO-DEMO-2026</code></p></details></div>
       </div>
     </section>
     <section id="workspace" class="workspace" hidden>
@@ -65,7 +110,61 @@ window.ARCO_EDITION={version:"1.0.0",displayVersion:"V1.00",name:"ARCO Piloto Pr
   </main>
   <footer class="footer"><span>ARCO <b>/</b> CLAVE · V1.00</span><span>Observar. Comprender. Acompañar.</span></footer>
   <section class="arco-terms" aria-label="Condiciones de uso" style="max-width:72rem;margin:1rem auto;padding:0 1.25rem"><details><summary>Leer condiciones de uso</summary><div class="arco-terms-box"><p class="arco-terms-note">Borrador local · 2026-10-28-borrador-2</p><h3>Titular y contacto del proyecto</h3><p>Antonio Alfonso · aalfonso@us.es. Institución de vinculación académica: Universidad de Sevilla. Esta vinculación no atribuye a la Universidad la titularidad del servicio, la responsabilidad del tratamiento ni un aval institucional.</p><h3>Estado del texto</h3><p>Borrador para revisión local. Deben completarse los datos legales del prestador y la información de privacidad de cada tratamiento. Este texto no constituye todavía un aviso legal ni una política de privacidad completos. La titularidad del servicio no determina por sí sola quién es responsable del tratamiento de los datos de un centro.</p><h3>Investigación y evaluación ética</h3><p>Estas condiciones no acreditan aprobación ética. Cuando ARCO se utilice en una investigación con personas o datos personales, el estudio deberá contar con la evaluación y autorizaciones que le correspondan antes de iniciarse. Las casillas de la aplicación no sustituyen la información a participantes, los consentimientos o asentimientos aplicables ni la autorización del centro.</p><h3>Finalidad y límites del informe</h3><p>ARCO presenta una fotografía de los datos disponibles para el ámbito y periodo seleccionados. Las olas se consultan por separado; el informe no se actualiza automáticamente ni describe necesariamente la situación actual. Los resultados dependen de las respuestas, la participación, la calidad del archivo y la configuración aplicada. Una ausencia de datos no equivale a ausencia de dificultades.</p><h3>Interpretación profesional</h3><p>La interpretación y las actuaciones corresponden a profesionales competentes, atendiendo al contexto y a otras evidencias. La herramienta no emite diagnósticos ni determina por sí sola la existencia o ausencia de acoso. No debe ser la única base de sanciones, etiquetas o decisiones con efectos relevantes sobre estudiantes. Una señal requiere revisión; su ausencia no justifica desatender una comunicación ni sustituye los protocolos de protección del centro.</p><h3>Uso autorizado</h3><p>Quien carga, consulta o entrega información declara actuar con autorización y dentro de las funciones que tiene asignadas. Debe utilizar únicamente los datos necesarios para la finalidad acordada, revisar el centro, periodo y ámbito, y comunicar errores por el canal autorizado. Poseer un archivo o una contraseña no concede por sí solo autorización para cualquier uso.</p><h3>Confidencialidad y distribución</h3><p>No se publicarán resultados identificables, clasificaciones de estudiantes ni capturas en canales no autorizados. Antes de entregar un informe se revisarán los destinatarios, los ámbitos y el permiso de exportación. Los informes y las claves se custodiarán separados y se compartirán por canales autorizados, según las instrucciones y los plazos de conservación del centro. Al terminar se cerrará la consulta, incluidas las vistas previas abiertas.</p><h3>PDF y copias</h3><p>El PDF contiene una copia del ámbito y periodo visibles. CLAVE crea una contraseña aleatoria para los PDF de cada consulta. Entrega la contraseña por separado. Los archivos descargados permanecen en el dispositivo tras cerrar la sesión.</p><h3>Procesamiento y privacidad</h3><p>En esta edición, DOVELA y CLAVE procesan los archivos seleccionados en el navegador sin remitir su contenido a un servidor de ARCO. No se guardan encuestas, claves ni aceptaciones de forma persistente por estas aplicaciones. Esto no elimina los archivos descargados ni las pestañas de vista previa abiertas. La visita a la web sí implica solicitudes al proveedor de alojamiento; no debe describirse como ausencia de toda comunicación por internet.</p><h3>Responsabilidades de cada parte</h3><p>El centro o la entidad que corresponda determina la finalidad, la legitimación, las personas autorizadas, la conservación y la información a participantes según su intervención real. El usuario debe seguir esas instrucciones y actuar con diligencia. El equipo proveedor, los autores y las instituciones vinculadas conservan las obligaciones que legal o contractualmente les correspondan. Esta declaración no traslada al usuario responsabilidades ajenas, no exonera de defectos imputables ni limita derechos irrenunciables.</p><h3>Qué significa marcar la casilla</h3><p>La casilla expresa una declaración de lectura y compromiso de uso en esta sesión. No sustituye el consentimiento de estudiantes o familias cuando sea necesario, la base jurídica del tratamiento, un contrato con el centro ni los acuerdos entre responsables y encargados. No se envía ni conserva un registro probatorio de aceptación, ni se verifica la identidad de quien marca la casilla.</p><h3>Incidencias</h3><p>Ante errores de datos o indicios de acceso o difusión no autorizados, se debe suspender el uso o la distribución afectados y comunicarlo al responsable designado por el centro, mediante su canal establecido. No se incluirán datos de estudiantes ni claves en solicitudes de soporte por canales no autorizados.</p><a download="ARCO-condiciones-2026-10-28-borrador-2.txt" href="data:text/plain;charset=utf-8,Condiciones%20de%20uso%20y%20confidencialidad%0AVersi%C3%B3n%202026-10-28-borrador-2%0A%0ATitular%20y%20contacto%20del%20proyecto%0AAntonio%20Alfonso%20%C2%B7%20aalfonso%40us.es.%20Instituci%C3%B3n%20de%20vinculaci%C3%B3n%20acad%C3%A9mica%3A%20Universidad%20de%20Sevilla.%20Esta%20vinculaci%C3%B3n%20no%20atribuye%20a%20la%20Universidad%20la%20titularidad%20del%20servicio%2C%20la%20responsabilidad%20del%20tratamiento%20ni%20un%20aval%20institucional.%0A%0AEstado%20del%20texto%0ABorrador%20para%20revisi%C3%B3n%20local.%20Deben%20completarse%20los%20datos%20legales%20del%20prestador%20y%20la%20informaci%C3%B3n%20de%20privacidad%20de%20cada%20tratamiento.%20Este%20texto%20no%20constituye%20todav%C3%ADa%20un%20aviso%20legal%20ni%20una%20pol%C3%ADtica%20de%20privacidad%20completos.%20La%20titularidad%20del%20servicio%20no%20determina%20por%20s%C3%AD%20sola%20qui%C3%A9n%20es%20responsable%20del%20tratamiento%20de%20los%20datos%20de%20un%20centro.%0A%0AInvestigaci%C3%B3n%20y%20evaluaci%C3%B3n%20%C3%A9tica%0AEstas%20condiciones%20no%20acreditan%20aprobaci%C3%B3n%20%C3%A9tica.%20Cuando%20ARCO%20se%20utilice%20en%20una%20investigaci%C3%B3n%20con%20personas%20o%20datos%20personales%2C%20el%20estudio%20deber%C3%A1%20contar%20con%20la%20evaluaci%C3%B3n%20y%20autorizaciones%20que%20le%20correspondan%20antes%20de%20iniciarse.%20Las%20casillas%20de%20la%20aplicaci%C3%B3n%20no%20sustituyen%20la%20informaci%C3%B3n%20a%20participantes%2C%20los%20consentimientos%20o%20asentimientos%20aplicables%20ni%20la%20autorizaci%C3%B3n%20del%20centro.%0A%0AFinalidad%20y%20l%C3%ADmites%20del%20informe%0AARCO%20presenta%20una%20fotograf%C3%ADa%20de%20los%20datos%20disponibles%20para%20el%20%C3%A1mbito%20y%20periodo%20seleccionados.%20Las%20olas%20se%20consultan%20por%20separado%3B%20el%20informe%20no%20se%20actualiza%20autom%C3%A1ticamente%20ni%20describe%20necesariamente%20la%20situaci%C3%B3n%20actual.%20Los%20resultados%20dependen%20de%20las%20respuestas%2C%20la%20participaci%C3%B3n%2C%20la%20calidad%20del%20archivo%20y%20la%20configuraci%C3%B3n%20aplicada.%20Una%20ausencia%20de%20datos%20no%20equivale%20a%20ausencia%20de%20dificultades.%0A%0AInterpretaci%C3%B3n%20profesional%0ALa%20interpretaci%C3%B3n%20y%20las%20actuaciones%20corresponden%20a%20profesionales%20competentes%2C%20atendiendo%20al%20contexto%20y%20a%20otras%20evidencias.%20La%20herramienta%20no%20emite%20diagn%C3%B3sticos%20ni%20determina%20por%20s%C3%AD%20sola%20la%20existencia%20o%20ausencia%20de%20acoso.%20No%20debe%20ser%20la%20%C3%BAnica%20base%20de%20sanciones%2C%20etiquetas%20o%20decisiones%20con%20efectos%20relevantes%20sobre%20estudiantes.%20Una%20se%C3%B1al%20requiere%20revisi%C3%B3n%3B%20su%20ausencia%20no%20justifica%20desatender%20una%20comunicaci%C3%B3n%20ni%20sustituye%20los%20protocolos%20de%20protecci%C3%B3n%20del%20centro.%0A%0AUso%20autorizado%0AQuien%20carga%2C%20consulta%20o%20entrega%20informaci%C3%B3n%20declara%20actuar%20con%20autorizaci%C3%B3n%20y%20dentro%20de%20las%20funciones%20que%20tiene%20asignadas.%20Debe%20utilizar%20%C3%BAnicamente%20los%20datos%20necesarios%20para%20la%20finalidad%20acordada%2C%20revisar%20el%20centro%2C%20periodo%20y%20%C3%A1mbito%2C%20y%20comunicar%20errores%20por%20el%20canal%20autorizado.%20Poseer%20un%20archivo%20o%20una%20contrase%C3%B1a%20no%20concede%20por%20s%C3%AD%20solo%20autorizaci%C3%B3n%20para%20cualquier%20uso.%0A%0AConfidencialidad%20y%20distribuci%C3%B3n%0ANo%20se%20publicar%C3%A1n%20resultados%20identificables%2C%20clasificaciones%20de%20estudiantes%20ni%20capturas%20en%20canales%20no%20autorizados.%20Antes%20de%20entregar%20un%20informe%20se%20revisar%C3%A1n%20los%20destinatarios%2C%20los%20%C3%A1mbitos%20y%20el%20permiso%20de%20exportaci%C3%B3n.%20Los%20informes%20y%20las%20claves%20se%20custodiar%C3%A1n%20separados%20y%20se%20compartir%C3%A1n%20por%20canales%20autorizados%2C%20seg%C3%BAn%20las%20instrucciones%20y%20los%20plazos%20de%20conservaci%C3%B3n%20del%20centro.%20Al%20terminar%20se%20cerrar%C3%A1%20la%20consulta%2C%20incluidas%20las%20vistas%20previas%20abiertas.%0A%0APDF%20y%20copias%0AEl%20PDF%20contiene%20una%20copia%20del%20%C3%A1mbito%20y%20periodo%20visibles.%20CLAVE%20crea%20una%20contrase%C3%B1a%20aleatoria%20para%20los%20PDF%20de%20cada%20consulta.%20Entrega%20la%20contrase%C3%B1a%20por%20separado.%20Los%20archivos%20descargados%20permanecen%20en%20el%20dispositivo%20tras%20cerrar%20la%20sesi%C3%B3n.%0A%0AProcesamiento%20y%20privacidad%0AEn%20esta%20edici%C3%B3n%2C%20DOVELA%20y%20CLAVE%20procesan%20los%20archivos%20seleccionados%20en%20el%20navegador%20sin%20remitir%20su%20contenido%20a%20un%20servidor%20de%20ARCO.%20No%20se%20guardan%20encuestas%2C%20claves%20ni%20aceptaciones%20de%20forma%20persistente%20por%20estas%20aplicaciones.%20Esto%20no%20elimina%20los%20archivos%20descargados%20ni%20las%20pesta%C3%B1as%20de%20vista%20previa%20abiertas.%20La%20visita%20a%20la%20web%20s%C3%AD%20implica%20solicitudes%20al%20proveedor%20de%20alojamiento%3B%20no%20debe%20describirse%20como%20ausencia%20de%20toda%20comunicaci%C3%B3n%20por%20internet.%0A%0AResponsabilidades%20de%20cada%20parte%0AEl%20centro%20o%20la%20entidad%20que%20corresponda%20determina%20la%20finalidad%2C%20la%20legitimaci%C3%B3n%2C%20las%20personas%20autorizadas%2C%20la%20conservaci%C3%B3n%20y%20la%20informaci%C3%B3n%20a%20participantes%20seg%C3%BAn%20su%20intervenci%C3%B3n%20real.%20El%20usuario%20debe%20seguir%20esas%20instrucciones%20y%20actuar%20con%20diligencia.%20El%20equipo%20proveedor%2C%20los%20autores%20y%20las%20instituciones%20vinculadas%20conservan%20las%20obligaciones%20que%20legal%20o%20contractualmente%20les%20correspondan.%20Esta%20declaraci%C3%B3n%20no%20traslada%20al%20usuario%20responsabilidades%20ajenas%2C%20no%20exonera%20de%20defectos%20imputables%20ni%20limita%20derechos%20irrenunciables.%0A%0AQu%C3%A9%20significa%20marcar%20la%20casilla%0ALa%20casilla%20expresa%20una%20declaraci%C3%B3n%20de%20lectura%20y%20compromiso%20de%20uso%20en%20esta%20sesi%C3%B3n.%20No%20sustituye%20el%20consentimiento%20de%20estudiantes%20o%20familias%20cuando%20sea%20necesario%2C%20la%20base%20jur%C3%ADdica%20del%20tratamiento%2C%20un%20contrato%20con%20el%20centro%20ni%20los%20acuerdos%20entre%20responsables%20y%20encargados.%20No%20se%20env%C3%ADa%20ni%20conserva%20un%20registro%20probatorio%20de%20aceptaci%C3%B3n%2C%20ni%20se%20verifica%20la%20identidad%20de%20quien%20marca%20la%20casilla.%0A%0AIncidencias%0AAnte%20errores%20de%20datos%20o%20indicios%20de%20acceso%20o%20difusi%C3%B3n%20no%20autorizados%2C%20se%20debe%20suspender%20el%20uso%20o%20la%20distribuci%C3%B3n%20afectados%20y%20comunicarlo%20al%20responsable%20designado%20por%20el%20centro%2C%20mediante%20su%20canal%20establecido.%20No%20se%20incluir%C3%A1n%20datos%20de%20estudiantes%20ni%20claves%20en%20solicitudes%20de%20soporte%20por%20canales%20no%20autorizados.">Descargar este texto</a></div></details></section>
-  <!--SCRIPTS-->
+  <template id="classroom-network-template">
+<article class="figure" aria-labelledby="cn-roomTitle">
+  <header class="figure-head"><div><h2 id="cn-roomTitle" tabindex="-1">Red del aula</h2><p class="meta" id="cn-scope"></p>
+   <button type="button" class="link help-button" id="cn-helpButton">Cómo leer la red</button><div class="view-switch" role="group" aria-label="Vista de la red">
+    <button type="button" id="cn-relationsView" aria-pressed="true" aria-controls="cn-map cn-detailContent">Relaciones y acoso</button>
+    <button type="button" id="cn-mediationView" aria-pressed="false" aria-controls="cn-map cn-detailContent">Mediación</button>
+   </div>
+  </div>
+  <div class="network-layers" id="cn-relationLayers" role="group" aria-label="Capas de relaciones y acoso">
+   <button type="button" data-kind="flag" aria-pressed="true"><span class="swatch" aria-hidden="true"></span>Ver flechas de acoso</button>
+   <button type="button" data-kind="neg" aria-pressed="false"><span class="swatch" aria-hidden="true"></span>Ver relaciones negativas</button>
+   <button type="button" data-kind="pos" aria-pressed="false"><span class="swatch" aria-hidden="true"></span>Ver relaciones positivas</button>
+  </div>
+  <div class="network-layers" id="cn-mediationLayers" role="group" aria-label="Nominaciones de mediación" hidden>
+   <button type="button" data-med-kind="med" aria-pressed="true"><span class="swatch" aria-hidden="true"></span>Buena mediación</button>
+   <button type="button" data-med-kind="medNeg" aria-pressed="true"><span class="swatch" aria-hidden="true"></span>Mala mediación</button>
+  </div></header>
+  <p class="notice" id="cn-layerNote" hidden></p>
+  <div class="chart-top"><div class="map-options">
+   <label class="map-option"><input type="checkbox" id="cn-outside" checked> Mostrar otras aulas</label>
+   <label class="map-option" id="cn-mutualOption"><input type="checkbox" id="cn-mutual" aria-describedby="cn-mutualInfo"> Solo mutuas (incluyendo positivas)</label>
+   <label class="map-option" id="cn-intensityOption" hidden><input type="checkbox" id="cn-intensity" checked aria-controls="cn-map"> Grosor por intensidad</label>
+   <button type="button" class="link" id="cn-hideOnMap" aria-controls="cn-map cn-detailContent" hidden></button>
+  </div><span id="cn-panHint" hidden>Desliza para explorar</span><button type="button" id="cn-fit" class="link" aria-pressed="false">Ver red completa</button></div>
+  <details id="cn-hiddenSources" class="hidden-sources" hidden>
+   <summary id="cn-hiddenSummary">Aulas ocultas</summary>
+   <div id="cn-restoreList" class="restore-list"></div>
+  </details>
+  <div id="cn-scroll" tabindex="0" aria-label="Gráfico de la red. Puedes desplazarlo en pantallas pequeñas."><svg id="cn-map" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Red de estudiantes y aulas conectadas"></svg></div>
+  <div class="figure-foot"><div class="legend" aria-label="Símbolos de la red">
+   <span class="self-flag-key"><i aria-hidden="true" class="round self"></i>Se incluye en la lista de acoso</span>
+   <span class="flag-key"><i aria-hidden="true" class="round peer-thin"></i><i aria-hidden="true" class="round peer-thick"></i>Aro rojo por menciones de acoso</span>
+   <span id="cn-absenceKey"><i aria-hidden="true" class="round absent"></i>Sin respuestas</span>
+   <span class="med-key" hidden><i aria-hidden="true" class="round med-good"></i>Buena mediación</span>
+   <span class="med-key" hidden><i aria-hidden="true" class="round med-poor"></i>Mala mediación</span>
+   <span class="med-self-key" hidden>Relleno por valoración propia · Aro más grueso, más personas que le nombran</span>
+   <span id="cn-strengthKey" hidden><i class="line-key" aria-hidden="true"></i><i class="line-key strong" aria-hidden="true"></i>Flecha gruesa si la relación es muy buena o muy mala</span>
+   <span id="cn-medEmpty" role="status" hidden></span>
+  </div><span id="cn-visibleCount" role="status"></span></div>
+ </article>
+ <section class="inspector" aria-label="Detalle de las conexiones"><div class="inspect-head"><div><h2 id="cn-detailTitle">Explorar conexiones</h2><p id="cn-detailHint">Selecciona un estudiante del aula o un aula lateral.</p></div><div class="inspect-actions"><label class="sr" for="cn-pick">Seleccionar estudiante o aula</label><select id="cn-pick"></select><button class="link" type="button" id="cn-clearSelection" hidden>Quitar selección</button></div></div><div id="cn-detailContent"></div></section>
+ <span class="sr" aria-live="polite" id="cn-announcement"></span>
+<dialog id="cn-help"><div class="dialog-top"><h2>Cómo leer la red</h2><button type="button" id="cn-closeHelp" aria-label="Cerrar ayuda">×</button></div>
+ <dl><dt class="help-rel">Posición de cada estudiante</dt><dd class="help-rel">Quienes reciben más menciones positivas tienden a aparecer arriba. <span id="cn-horizontalHint">Las negativas aumentan hacia la izquierda.</span> La ubicación es aproximada y se mantiene al cambiar los filtros. La posición utiliza las relaciones incluidas en tu acceso y periodo.</dd>
+ <dt class="help-rel">Relleno y anillo</dt><dd class="help-rel">El interior rojo significa que la persona incluyó su propio código en la pregunta de posible acoso. El grosor del anillo indica cuántas personas distintas la mencionaron. El relleno y el anillo pueden coincidir en la vista «Relaciones y acoso».</dd>
+ <dt class="help-rel">Intensidad de la relación</dt><dd class="help-rel">Con «Grosor por intensidad», una valoración buena o mala se dibuja fina y una muy buena o muy mala, gruesa. Si llegan las dos intensidades desde la misma aula, verás dos flechas.</dd>
+ <dt class="help-med">Mediación</dt><dd class="help-med">Verde para buena o muy buena mediación y amarillo para mala o muy mala. Cada aro cuenta personas distintas que le han nombrado. Si recibe ambas valoraciones, el aro verde va por dentro y el amarillo por fuera. El relleno recoge la valoración que hizo de sí mismo.</dd>
+ <dt>Círculo discontinuo</dt><dd>El contorno discontinuo identifica a quien figura sin respuesta en el informe. También puede recibir menciones.</dd>
+ <dt>Flechas y otras aulas</dt><dd>La flecha va de quien nombra a quien recibe la mención. Solo entran menciones desde las otras aulas. Para ocultar una, selecciónala y pulsa «Ocultar esta aula». Recupera el aula en «Aulas ocultas». Las flechas, los anillos y los recuentos se calculan con las aulas incluidas. Desactiva «Mostrar otras aulas» para ver solo la propia.</dd>
+ <dt class="help-rel">Solo mutuas</dt><dd class="help-rel" id="cn-mutualInfo">Una relación positiva es mutua cuando ambas personas la valoran como buena o muy buena. En una negativa, ambas la valoran como mala o muy mala. En acoso, ambas se mencionan como posibles víctimas. El filtro se aplica a las flechas. Los anillos cuentan todas las menciones de acoso del ámbito elegido.</dd>
+</dl>
+ <label class="flip help-rel"><input type="checkbox" id="cn-flip"> Situar más relaciones negativas a la derecha</label>
+</dialog>
+</template>
+<!--SCRIPTS-->
 </body>
 </html>
 `,css:`/* Manrope — bundled under SIL Open Font License 1.1.
@@ -313,7 +412,402 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
 
 /* Presentación: geometría y colores semánticos de relaciones conservados. */
 .clave-network{font-family:var(--arco-font);color:var(--ink)}.clave-network__controls{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--arco-paper);gap:14px}.clave-network__field{font-size:13px;min-width:0;gap:8px}.clave-network input,.clave-network select{font-size:15px;min-height:46px;border:1px solid var(--arco-control-line);border-radius:9px}.clave-network__button{min-height:44px;min-width:44px;border-radius:9px;border-color:var(--arco-control-line);background:white;color:var(--teal);font:600 13px var(--arco-font)}.clave-network__button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}.clave-network__button:hover{background:var(--arco-soft)}.clave-network__button[aria-pressed=true]:hover{background:var(--arco-primary-hover)}.clave-network__legend{font-size:13px;gap:10px 18px;margin:18px 0 14px}.clave-network__legend span{line-height:1.5}.clave-network__viewport{border-color:var(--line);border-radius:16px;background-color:white;background-image:radial-gradient(#d8e4e8 .7px,transparent .7px);background-size:20px 20px}.clave-network__node-label{font-family:var(--arco-font);font-size:12px;fill:var(--ink)}.clave-network__status,.clave-network__hint{font-size:13px;color:var(--muted);line-height:1.7}.clave-network__details summary{min-height:44px;font-size:14px;color:var(--teal);padding:12px 0}.clave-network td,.clave-network th{font-size:13px;padding:12px}.clave-network th{background:var(--arco-soft)}.clave-network :focus-visible{outline-color:var(--arco-focus)}
-@media(max-width:650px){.clave-network__controls{padding:14px;gap:12px}.clave-network__field{flex:1 1 100%;font-size:13px}.clave-network input,.clave-network select{font-size:16px}.clave-network__zoom{gap:8px;flex-wrap:wrap}.clave-network__viewport{min-height:300px;border-radius:12px}.clave-network__legend{margin-top:16px}.clave-network__table-wrap{overflow:auto}.clave-network__button{font-size:13px}}`,scripts:[`/* Versioned draft, shared by the local site and self-contained HTML. No tracking. */
+@media(max-width:650px){.clave-network__controls{padding:14px;gap:12px}.clave-network__field{flex:1 1 100%;font-size:13px}.clave-network input,.clave-network select{font-size:16px}.clave-network__zoom{gap:8px;flex-wrap:wrap}.clave-network__viewport{min-height:300px;border-radius:12px}.clave-network__legend{margin-top:16px}.clave-network__table-wrap{overflow:auto}.clave-network__button{font-size:13px}}
+.classroom-network { --ink:#193944;--muted:#4e6570;--page:#f2f6f7;--paper:#fff;--line:#ccd9dd;--teal:#16696b;--green:#1d7972;--amber:#9b601e;--red:#ab3441;--pale:#f8e9ec }
+.classroom-network * { box-sizing:border-box }
+.classroom-network button, .classroom-network select, .classroom-network input { font:inherit }
+.classroom-network button, .classroom-network select { color:var(--ink) }
+.classroom-network button { cursor:pointer }
+.classroom-network button:focus-visible, .classroom-network select:focus-visible, .classroom-network input:focus-visible, .classroom-network #cn-scroll:focus-visible, .classroom-network summary:focus-visible { outline:3px solid #207d91;outline-offset:3px }
+.classroom-network button[hidden], .classroom-network [hidden] { display:none!important }
+.classroom-network h2, .classroom-network p { margin:0 }
+.classroom-network button { touch-action:manipulation }
+.classroom-network .inspect-actions { margin-left:auto;display:flex;gap:14px;align-items:center }
+.classroom-network .plain, .classroom-network .link { background:none;border:0;padding:6px 3px;color:var(--teal);font-weight:700 }
+.classroom-network .plain:hover, .classroom-network .link:hover { text-decoration:underline }
+.classroom-network select { background:#fff;border:1px solid #b7c7cc;border-radius:8px;padding:8px 9px;font-size:14px;font-weight:600;min-height:41px;max-width:100% }
+.classroom-network .notice { font-size:13px;padding:10px 14px;border-left:3px solid var(--amber);margin:0 0 14px;background:#faf3e8 }
+.classroom-network .figure { border:1px solid #c6d5d8;border-radius:17px;background:var(--paper);overflow:hidden }
+.classroom-network .figure-head { display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:17px clamp(13px,2vw,26px) 15px;border-bottom:1px solid #e2eaeb }
+.classroom-network .figure-head h2, .classroom-network .inspector h2, .classroom-network .dialog-top h2 { font-weight:750;letter-spacing:-.035em;font-size:clamp(20px,2vw,26px);line-height:1.18 }
+.classroom-network .meta, .classroom-network .inspect-head p { font-size:13px;color:var(--muted);margin-top:4px }
+.classroom-network .network-layers { display:flex;flex-wrap:wrap;gap:7px }
+.classroom-network .network-layers button { border:1px solid var(--layer-line);border-radius:20px;background:var(--layer-bg);color:var(--layer-ink);padding:7px 11px;display:inline-flex;align-items:center;gap:7px;min-height:37px;font-size:12px;font-weight:750 }
+.classroom-network .network-layers [data-kind=pos] { --layer-line:#a1c7bf;--layer-bg:#edf6f2;--layer-ink:#215c52 }
+.classroom-network .network-layers [data-kind=neg] { --layer-line:#dbc298;--layer-bg:#fbf4e9;--layer-ink:#785018 }
+.classroom-network .network-layers [data-kind=flag] { --layer-line:#dcb0b8;--layer-bg:#fbf0f3;--layer-ink:#922d42 }
+.classroom-network .network-layers button[aria-pressed=false] { background:white;border-color:#c4cfd1;color:#526972 }
+.classroom-network .network-layers button[aria-pressed=false] .swatch { opacity:.4 }
+.classroom-network .swatch { width:19px;height:0;border-top:2px solid currentColor }
+.classroom-network .network-layers [data-kind=neg] .swatch { border-top-style:dashed }
+.classroom-network .network-layers [data-kind=flag] .swatch { border-top:3px dotted currentColor }
+.classroom-network .chart-top { display:flex;justify-content:space-between;align-items:center;padding:12px clamp(13px,2vw,26px) 1px;min-height:32px;color:#415963;font-size:12px;font-weight:720 }
+.classroom-network .chart-top .link { font-size:12px }
+.classroom-network .chart-top { gap:7px;flex-wrap:wrap }
+.classroom-network .chart-top #cn-panHint { color:var(--muted);font-size:10.5px;font-weight:550;margin-left:auto }
+@media(max-width:430px) {
+.classroom-network .chart-top #cn-panHint { order:3;flex-basis:100%;text-align:right;padding-bottom:2px }
+}
+.classroom-network .chart-top #cn-fit[hidden] { display:none }
+.classroom-network #cn-scroll { width:100%;overflow:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#9ab5bb transparent }
+.classroom-network #cn-map { display:block;max-width:none;margin:0 auto;font-family:inherit }
+.classroom-network #cn-map text { pointer-events:none;user-select:none }
+.classroom-network #cn-map .shape { cursor:pointer }
+.classroom-network .shape .focus { fill:none;stroke:#195267;stroke-width:3;opacity:0;pointer-events:none }
+.classroom-network .shape:hover .focus, .classroom-network .shape:focus-visible .focus, .classroom-network .shape.selected .focus { opacity:1 }
+.classroom-network .shape:focus { outline:0 }
+.classroom-network .figure-foot { display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#f7faf9;border-top:1px solid #dce7e6;padding:10px clamp(13px,2vw,26px);font-size:12px;color:var(--muted) }
+.classroom-network .legend { display:flex;gap:15px;flex-wrap:wrap;align-items:center }
+.classroom-network .legend strong { color:var(--ink);font-weight:750 }
+.classroom-network .legend span { display:inline-flex;gap:6px;align-items:center }
+.classroom-network .round { width:15px;height:15px;display:inline-block;flex:none;border-radius:50%;box-sizing:border-box;background:#fff }
+.classroom-network .round.self { border:1px solid #96313f;background:var(--red) }
+.classroom-network .round.peer-thin { border:2px solid var(--red) }
+.classroom-network .round.peer-thick { width:18px;height:18px;border:4px solid var(--red);margin-left:-3px }
+.classroom-network .round.absent { border:2px dashed #526f78 }
+.classroom-network .network-layers button[data-kind=flag][aria-pressed=true] { color:white;background:#9a3344;border-color:#9a3344 }
+.classroom-network .view-switch { display:inline-flex;gap:2px;max-width:100%;margin-top:9px;padding:2px;border:1px solid #c3d1d4;border-radius:9px;background:#f2f6f6 }
+.classroom-network .view-switch button { min-height:33px;padding:4px 11px;border:0;border-radius:6px;background:transparent;color:var(--muted);font-size:12px;font-weight:720 }
+.classroom-network .view-switch button[aria-pressed=true] { color:#fff;background:#245963 }
+.classroom-network .network-layers [data-med-kind=med] { --layer-line:#9dc8ac;--layer-bg:#edf7ef;--layer-ink:#21623f }
+.classroom-network .network-layers [data-med-kind=medNeg] { --layer-line:#d8b63c;--layer-bg:#fff8d7;--layer-ink:#6d5500 }
+.classroom-network .network-layers [data-med-kind=medNeg] .swatch { border-top-style:dashed }
+.classroom-network .round.med-good { background:#27774e;border:1px solid #206341 }
+.classroom-network .round.med-poor { background:#f2ca47;border:1px solid #937300 }
+.classroom-network:not(.mediation-view) .help-med, .classroom-network.mediation-view .help-rel { display:none!important }
+.classroom-network .line-key { width:17px;border-top:2px solid #415d66 }
+.classroom-network .line-key.strong { border-width:4px;margin-left:-2px }
+.classroom-network .type-med { color:#21633f }
+.classroom-network .type-medNeg { color:#715600 }
+.classroom-network .map-options { display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px }
+.classroom-network .hidden-sources { margin:0 clamp(13px,2vw,26px) 2px;color:var(--teal);font-size:12px;font-weight:700 }
+.classroom-network .hidden-sources summary { width:fit-content;max-width:100%;cursor:pointer;padding:8px 3px }
+.classroom-network .restore-list, .classroom-network .room-actions { display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px }
+.classroom-network .restore-list .link, .classroom-network #cn-hideOnMap, .classroom-network .room-actions .link { min-height:36px }
+.classroom-network .room-actions { margin:7px 0;font-size:13px }
+.classroom-network .map-option { display:inline-flex;align-items:center;gap:8px;min-height:32px;cursor:pointer }
+.classroom-network .map-option input { width:17px;height:17px;accent-color:var(--teal);margin:0;cursor:pointer }
+.classroom-network #cn-map .room-field { fill:#f8fbfa;stroke:#e1eaea;stroke-width:1 }
+.classroom-network .inspector { margin-top:16px;border-top:1px solid #c7d5d8;padding:16px 2px 0 }
+.classroom-network .inspect-head { display:flex;align-items:center;justify-content:space-between;gap:12px }
+.classroom-network .inspect-head h2 { font-size:20px }
+.classroom-network .inspect-actions { gap:10px;flex-wrap:wrap }
+.classroom-network .inspect-actions .link { font-size:12px }
+.classroom-network #cn-detailHint>span { display:block;line-height:1.5 }
+.classroom-network .totals { display:grid;grid-template-columns:minmax(0,1fr);gap:3px;margin:12px 0;color:var(--muted);font-size:13px }
+.classroom-network .totals b { color:var(--ink) }
+.classroom-network .mentions { max-height:18rem;max-width:48rem;overflow:auto;list-style:none;margin:10px 0 0;padding:0;border:1px solid var(--line);border-radius:9px;background:white;font-size:13px;line-height:1.45 }
+.classroom-network .mentions:focus-visible { outline:3px solid #207d91;outline-offset:2px }
+.classroom-network .mentions li { padding:7px 12px;overflow-wrap:anywhere }
+.classroom-network .mentions li+li { border-top:1px solid #e6ecee }
+.classroom-network .mentions li>div { display:block }
+.classroom-network .mention-kind { font-size:12px;font-weight:650 }
+.classroom-network .participation { margin:10px 0 0;font-size:13px;color:var(--muted) }
+.classroom-network .type-pos { color:#206b5b }
+.classroom-network .type-neg { color:#815012 }
+.classroom-network .type-flag { color:#9d3548 }
+.classroom-network .empty { font-size:13px;margin:10px 0 }
+.classroom-network .sr { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0 }
+.classroom-network dialog { border:1px solid var(--line);border-radius:16px;padding:22px;color:var(--ink);background:#fff;width:min(520px,calc(100% - 28px));max-height:86dvh;overflow:auto }
+.classroom-network dialog::backdrop { background:rgb(14 42 53 / .4) }
+.classroom-network .dialog-top { display:flex;align-items:center;justify-content:space-between;gap:10px }
+.classroom-network .dialog-top button { border:1px solid var(--line);border-radius:50%;background:#fff;width:35px;height:35px;font-size:21px;line-height:1 }
+.classroom-network .dialog-top h2 { font-size:23px }
+.classroom-network dt { font-size:14px;font-weight:800;margin-top:14px }
+.classroom-network dd { margin:4px 0 0;font-size:13px;color:var(--muted);line-height:1.55 }
+.classroom-network .flip { display:flex;gap:9px;align-items:center;padding-top:13px;border-top:1px solid var(--line);font-size:13px;font-weight:700 }
+.classroom-network .flip input { accent-color:var(--teal);width:17px;height:17px }
+@media(max-width:760px) {
+.classroom-network .figure-head { gap:12px }
+.classroom-network .network-layers button { min-height:39px }
+.classroom-network .inspect-head { align-items:flex-start;flex-wrap:wrap }
+.classroom-network .inspect-actions { margin-left:0 }
+}
+@media(max-width:560px) {
+.classroom-network .figure-head { padding:13px 11px 11px }
+.classroom-network .network-layers { gap:5px }
+.classroom-network .network-layers button { font-size:11px;padding:5px 8px;gap:5px;min-height:38px }
+.classroom-network .swatch { width:12px }
+.classroom-network .figure-foot { font-size:11.5px }
+.classroom-network .legend { gap:9px }
+.classroom-network .meta, .classroom-network .inspect-head p { font-size:12px }
+.classroom-network .chart-top { font-size:11.5px }
+.classroom-network .mentions li { padding:7px 9px }
+}
+@media(forced-colors:active) {
+.classroom-network .shape .focus { stroke:Highlight }
+.classroom-network .network-layers [aria-pressed=true] { border:2px solid Highlight }
+}
+.classroom-network { min-width:0; margin:1.35rem 0; color:var(--ink); }
+.classroom-network .figure-head { background:var(--paper); position:static; color:var(--ink); }
+.classroom-network .help-button { float:right; margin-inline-start:.85rem; }
+.classroom-network .notice { margin:0; }
+.classroom-network button:disabled { opacity:.48; cursor:default; }
+.classroom-network .view-switch { width:fit-content; }
+.classroom-network .figure-head > div { max-width:100%; min-width:0; }
+.classroom-network #cn-map { max-width:none; }
+.classroom-network #cn-detailContent .open-person { display:block; width:fit-content; margin-block:8px; }
+.classroom-network #cn-roomTitle { scroll-margin-block-start:5rem; }
+.classroom-network .figure-head h2, .classroom-network .inspector h2 { font-family:inherit; }
+`,scripts:[`/* ARCO interface copy. Workbook values, identifiers, answers and credentials are application data. */
+(() => {
+  'use strict';
+  const data = document.getElementById('arco-i18n-data');
+  if (!data || window.ArcoI18n) return;
+  const attributes = ['aria-label','aria-description','aria-valuetext','title','alt','placeholder','label','data-label','content'];
+  const skip = 'script,style,noscript,code,pre,textarea,[contenteditable=true],[translate=no],[data-arco-verbatim]';
+  const trim = text => text.replace(/\\s+/g,' ').trim();
+  const slots = text => text.match(/\\{\\d+\\}/g) || [];
+  const textRecords = new WeakMap(), attributeRecords = new WeakMap(), termRecords = new WeakMap();
+  const fileControls = new WeakMap();
+  const routes = new Set(['index.html','DEMO.html','SALMER.html','DOVELA.html','CLAVE.html','GUIA.html','CLAVE-SALMER.html','Red_del_aula.html']);
+  const returnLanguages = new Set(['es','en']);
+  let selected = 'es', ready = false, catalogue, exact = new Map(), patterns = [], studyWords = new Set();
+  let loading = null, observer, pending = false;
+  const updated = new Set();
+  function install(pack) {
+    if (pack?.version !== 1 || !pack.secciones || typeof pack.secciones !== 'object') throw Error('ARCO_LEXICON_FORMAT');
+    const entries = new Map(), formats = [];
+    for (const section of Object.values(pack.secciones)) {
+      for (const [source, entry] of Object.entries(section)) {
+        const variables = slots(source).sort().join('|');
+        if (entries.has(source) || !source || !entry || ['es','en'].some(k =>
+          typeof entry[k] !== 'string' || !entry[k].trim() || entry[k].length > 6000 ||
+          slots(entry[k]).sort().join('|') !== variables)) throw Error('ARCO_LEXICON_ENTRY');
+        entries.set(source, entry);
+        if (!variables || /\\}\\{/.test(source)) continue;
+        const tokens = source.split(/(\\{\\d+\\})/), literals = tokens.filter((_,i)=>!(i%2));
+        if (literals.join('').trim().length < 2) continue;
+        formats.push({source,entry,tokens,weight:literals.join('').length});
+      }
+    }
+    formats.sort((a,b)=>b.weight-a.weight);
+    exact=entries; patterns=formats; catalogue=pack;
+  }
+  // Literals are matched with indexOf, so custom copy is never evaluated as a regular expression.
+  function capture(text, pattern) {
+    const tokens = pattern.tokens, first=tokens[0], end=tokens.at(-1);
+    if (!text.startsWith(first) || !text.endsWith(end)) return null;
+    let pos=first.length;
+    const args=[];
+    for (let n=1;n<tokens.length;n+=2) {
+      const after=tokens[n+1], last=n+1===tokens.length-1;
+      const next=last?text.length-after.length:text.indexOf(after,pos);
+      if (next<pos) return null;
+      const index=Number(tokens[n].slice(1,-1)), value=text.slice(pos,next);
+      if (args[index]!==undefined && args[index]!==value) return null;
+      args[index]=value;pos=next+after.length;
+    }
+    // "de" also appears in ordinary Spanish sentences; this pattern represents a numeric count.
+    if (/^\\{0\\} de \\{1\\}/.test(pattern.source) && !/^[\\d., –-]+$/.test(args[0])) return null;
+    return pos===text.length?args:null;
+  }
+  function formatted(key, values, translateParameters=false) {
+    const template=exact.get(key)?.[selected] ?? key;
+    return template.replace(/\\{(\\d+)\\}/g,(token,index)=>{
+      const value=values[index];
+      if(value===undefined||value===null)return value===undefined?token:'';
+      const original=String(value);
+      return translateParameters&&!studyWords.has(trim(original))?convert(original,1):original;
+    });
+  }
+  function convert(original,depth=0) {
+    if(typeof original!=='string'||!original.trim()||depth>5||original.length>5000)return original;
+    const key=trim(original), entry=exact.get(key), whitespace=result=>
+      original.slice(0, original.length-original.trimStart().length) + result + original.slice(original.trimEnd().length);
+    if(depth && studyWords.has(key))return original;
+    if(entry && !slots(key).length)return whitespace(entry[selected]);
+    if(selected==='en' && /^-?\\d+,\\d{1,2}$/.test(key))return whitespace(key.replace(',','.'));
+    const arrow=key.match(/^(.*?)\\s+([↑↓↕→↗←])$/);
+    if(arrow && exact.has(arrow[1]))return whitespace(convert(arrow[1],depth+1)+' '+arrow[2]);
+    if(/^(?:https?:|blob:|data:|[0-9a-f]{24,}|[\\wÀ-ž .()-]+\\.(?:xlsx?|csv|arco|dovela|pdf|json))$/i.test(key))return original;
+    if(original.trim().includes('\\n'))return original.split('\\n').map(line=>convert(line,depth+1)).join('\\n');
+    const counted=key.match(/^([\\d.,]+(?:\\s*[%/]\\s*[\\d.,]+)?)\\s+(.+)$/);
+    if(counted && exact.has(counted[2]))return whitespace(counted[1]+' '+convert(counted[2],depth+1));
+    for (const pattern of patterns) {
+      const args=capture(key,pattern);
+      if(!args)continue;
+      const message=pattern.entry[selected].replace(/\\{(\\d+)\\}/g,(_,n)=>{
+        const value=args[n];return value===undefined?'':studyWords.has(trim(value))?value:convert(value,depth+1);
+      });
+      return whitespace(message);
+    }
+    const sentences=key.split(/(?<=[.!?])\\s+(?=[¿¡A-ZÁÉÍÓÚÜÑ])/u);
+    if(sentences.length>1)return whitespace(sentences.map(part=>convert(part,depth+1)).join(' '));
+    for (const sep of [' · ',' › ',' → ',': ','; ']) {
+      if(key.includes(sep))return whitespace(key.split(sep).map(text=>convert(text,depth+1)).join(sep));
+    }
+
+
+    return original;
+  }
+  function isProtected(element) {return !element || Boolean(element.closest(skip));}
+  function apply(record,now,write) {
+    if(!record || now!==record.written)record={source:now,written:now};
+    const target=convert(record.source);
+    if(target!==now)write(target);
+    record.written=target;
+    return record;
+  }
+  function translateText(node) {
+    const owner=node.parentElement;
+    if(!owner||isProtected(owner)||!node.data.trim())return;
+    if(owner.tagName==='OPTION'&&!owner.hasAttribute('value'))owner.value=owner.textContent;
+    textRecords.set(node,apply(textRecords.get(node),node.data,v=>{node.data=v;}));
+  }
+  function localURL(raw) {
+    if(!raw||raw.startsWith('#'))return raw;
+    let url;try{url=new URL(raw,location.href);}catch{return raw;}
+    if(!['http:','https:','file:'].includes(url.protocol)||url.origin!==location.origin||!routes.has(url.pathname.split('/').pop()))return raw;
+    if(selected==='en')url.searchParams.set('lang','en');
+    else if(url.searchParams.has('lang'))url.searchParams.delete('lang');
+    else return raw;
+    return url.href;
+  }
+  function prepareFile(input) {
+    if(input.hidden||input.closest('[hidden]')||input.closest('.arco-file')||fileControls.has(input))return;
+    const wrap=document.createElement('span'),action=document.createElement('span'),name=document.createElement('span');
+    wrap.className='arco-file';action.className='arco-file-action';name.className='arco-file-name';
+    action.setAttribute('aria-hidden','true');name.setAttribute('aria-hidden','true');
+    input.before(wrap);wrap.append(input,action,name);
+    fileControls.set(input,{action,name});updateFile(input);
+  }
+  function updateFile(input) {
+    const ui=fileControls.get(input);if(!ui)return;
+    const files=input.files;
+    const action=convert(input.multiple?'Elegir archivos':'Elegir archivo');
+    const caption=!files?.length?convert('Ningún archivo seleccionado'):files.length===1?files[0].name:formatted('{0} archivos seleccionados',[files.length]);
+    ui.name.setAttribute('translate','no');ui.action.setAttribute('translate','no');
+    if(ui.action.textContent!==action)ui.action.textContent=action;
+    if(ui.name.textContent!==caption)ui.name.textContent=caption;
+  }
+  function termDownload(a){
+    if(!a.hasAttribute('download')||!a.download.startsWith('ARCO-condiciones-'))return;
+    const prefix='data:text/plain;charset=utf-8,',current=a.getAttribute('href')||'';
+    if(!current.startsWith(prefix))return;
+    let original=termRecords.get(a);
+    if(original===undefined){
+      try{original=decodeURIComponent(current.slice(prefix.length));}catch{return;}
+      termRecords.set(a,original);
+    }
+    const href=prefix+encodeURIComponent(original.split('\\n').map(s=>convert(s)).join('\\n'));
+    if(current!==href)a.setAttribute('href',href);
+  }
+  function translateElement(el) {
+    if(el.matches(skip)||isProtected(el))return;
+    let records=attributeRecords.get(el);
+    for(const attr of attributes){
+      const value=el.getAttribute(attr);if(!value)continue;
+      if(attr==='content' && !(el.tagName==='META'&&['description','og:description','og:title'].includes(el.name||el.getAttribute('property'))))continue;
+      if(!records){records=new Map();attributeRecords.set(el,records);}
+      records.set(attr,apply(records.get(attr),value,v=>el.setAttribute(attr,v)));
+    }
+    if(el.tagName==='A'){
+      if(el.hasAttribute('download'))termDownload(el);
+      else{
+        const from=el.getAttribute('href');
+        const to=el.id==='preview-link'&&from?.startsWith('blob:')?from.split('#')[0]+'#lang='+selected:localURL(from);
+        if(to&&to!==from)el.setAttribute('href',to);
+      }
+    }
+    if(el.matches('input[type=file]')){prepareFile(el);updateFile(el);}
+  }
+  function visit(root){
+    if(root.nodeType===3){translateText(root);return;}
+    if(root.nodeType!==1||isProtected(root))return;
+    translateElement(root);
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+      acceptNode(node){if(node.nodeType===1 && node.matches(skip))return NodeFilter.FILTER_REJECT;
+        return node.nodeType===3&&!node.data.trim()?NodeFilter.FILTER_SKIP:NodeFilter.FILTER_ACCEPT;}
+    });
+    let item;while((item=walker.nextNode()))item.nodeType===3?translateText(item):translateElement(item);
+  }
+  function flush() {
+    pending=false;
+    const roots=new Set(updated);updated.clear();
+    for(const root of roots){
+      if(!root.isConnected)continue;
+      let parent=root.parentNode;
+      while(parent&&!roots.has(parent))parent=parent.parentNode;
+      if(!parent)visit(root);
+    }
+  }
+  function queue(node){updated.add(node);if(!pending){pending=true;queueMicrotask(flush);}}
+  function display(){
+    document.documentElement.lang=selected==='en'?'en-GB':'es';
+    if(!ready)return;
+    observer.disconnect();updated.clear();
+    document.querySelectorAll('[data-arco-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.arcoLang===selected)));
+    visit(document.documentElement);
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:[...attributes,'href','hidden']});
+  }
+  function saveLocation(){
+    if(!['file:','http:','https:'].includes(location.protocol))return;
+    const url=new URL(location.href);
+    if(selected==='en')url.searchParams.set('lang','en');else url.searchParams.delete('lang');
+    if(url.href!==location.href)try{history.replaceState(history.state,'',url.href);}catch{/* Some file viewers restrict URL history. */}
+  }
+  function setLanguage(next,updateURL=true){
+    if(!returnLanguages.has(next))return;
+    selected=next;if(updateURL)saveLocation();
+    display();
+    document.querySelectorAll('iframe').forEach(frame=>{
+      try{const child=frame.contentWindow?.ArcoI18n;if(child&&child.language!==next)child.setLanguage(next,false);}catch{/* Other origins manage their own UI. */}
+    });
+    document.dispatchEvent(new CustomEvent('arco:languagechange',{detail:{language:next}}));
+  }
+  async function loadPublic(){
+    if(!data.hasAttribute('data-public-lexicon')||!/^https?:$/.test(location.protocol))return;
+    if(loading)return loading;
+    loading=(async()=>{
+      try{
+        const url=new URL('lexico-arco.json',location.href);
+        const response=await fetch(url,{method:'GET',mode:'same-origin',credentials:'omit',cache:'no-cache',redirect:'error',referrerPolicy:'no-referrer'});
+        if(!response.ok)throw Error('HTTP');
+        const text=await response.text();if(text.length>2000000)throw Error('SIZE');
+        const shared=JSON.parse(text);if(!shared?.secciones||!Object.values(shared.secciones).some(section=>Object.keys(section).length))throw Error('EMPTY');
+        install(shared);document.documentElement.dataset.lexiconState='ready';
+        const note=document.getElementById('arco-language-status');if(note)note.hidden=true;
+        display();
+      }catch{
+        document.documentElement.dataset.lexiconState='error';
+        const note=document.getElementById('arco-language-status');if(note)note.hidden=false;
+      }finally{loading=null;}
+    })();
+    return loading;
+  }
+  function boot(){
+    if(ready)return;ready=true;
+    const selector=document.getElementById('arco-language');
+    document.addEventListener('click',event=>{
+      const choice=event.target.closest?.('[data-arco-lang]');
+      if(choice)setLanguage(choice.dataset.arcoLang);
+      if(event.target.closest?.('[data-arco-retry]'))void loadPublic();
+    });
+    document.addEventListener('change',event=>{if(event.target.matches?.('input[type=file]'))queueMicrotask(()=>updateFile(event.target));},true);
+    window.addEventListener('popstate',()=>{const l=new URL(location.href).searchParams.get('lang');setLanguage(l==='en'?'en':'es',false);});
+    try{if(parent!==window && parent.ArcoI18n){selected=parent.ArcoI18n.language;if(selector)selector.hidden=true;}}catch{}
+    observer=new MutationObserver(changes=>{
+      for(const change of changes){
+        if(change.type==='childList')change.addedNodes.forEach(queue);
+        else if(change.type==='characterData'){if(textRecords.get(change.target)?.written!==change.target.data)queue(change.target);}
+        else if(change.attributeName==='hidden'||change.attributeName==='href'||attributeRecords.get(change.target)?.get(change.attributeName)?.written!==change.target.getAttribute(change.attributeName))queue(change.target);
+      }
+    });
+    display();void loadPublic();
+  }
+  const embedded=JSON.parse(data.textContent);install(embedded);
+  const uri=new URL(location.href);
+  const preferred=uri.searchParams.get('lang')||(uri.protocol==='blob:'?new URLSearchParams(uri.hash.slice(1)).get('lang'):null)||data.dataset.initialLanguage;
+  selected=preferred==='en'?'en':'es';
+  window.ArcoI18n=Object.freeze({
+    get language(){return selected;},get locale(){return selected==='en'?'en-GB':'es-ES';},get catalogue(){return catalogue;},
+    text:convert,sourceText:element=>Array.from(element.childNodes,n=>n.nodeType===3?(textRecords.get(n)?.source??n.data):n.textContent).join(''),format:formatted,setLanguage,link:localURL,refresh:display,
+    protectParameters(values){studyWords=new Set(values.filter(s=>typeof s==='string'&&s.trim()).map(trim));}
+  });
+  document.documentElement.lang=selected==='en'?'en-GB':'es';
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();`,`/* Versioned draft, shared by the local site and self-contained HTML. No tracking. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.ArcoTerms=api;})(globalThis,()=>{
   'use strict';
   const version='2026-10-28-borrador-2';
@@ -348,9 +842,10 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
 `,`/* Local PDF export. Snapshot only the visible report; never fetch or persist data. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.ClavePDF=factory();})(globalThis,()=>{
   'use strict';
+  const ui=text=>globalThis.ArcoI18n?.text(text)||text;
   const clean=value=>String(value??'').replace(/\\s+/g,' ').trim();
   function authorised(recipient,permissions){
-    return permissions?.export_pdf===true&&recipient?.type==='DNI_MASKED'&&/^[0-9]{2}\\*{2}[0-9]{2}\\*[0-9][A-Z]$/.test(recipient.value)&&typeof recipient.username==='string'&&/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(recipient.username);
+    return permissions?.export_pdf===true&&((recipient?.type==='INTERNAL'&&/^ID:[A-Z0-9]{4,9}$/.test(recipient.value))||recipient?.type==='DNI_MASKED'&&/^[0-9]{2}\\*{2}[0-9]{2}\\*[0-9][A-Z]$/.test(recipient.value))&&typeof recipient.username==='string'&&/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(recipient.username);
   }
   function capture(host,metadata){
     const blocks=[];
@@ -360,7 +855,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
       if(n.nodeType!==1)return;
       const tag=n.tagName.toLowerCase();
       if(n.hidden||n.getAttribute('aria-hidden')==='true'&&tag!=='svg'||n.matches('.executive-selection,.clave-network__controls,.clave-network__zoom,.clave-network__sr,.sr-only'))return;
-      if(tag==='details'&&!n.open)return;
+      if((tag==='details'||tag==='dialog')&&!n.open||n.matches('.classroom-network .chart-top,.classroom-network .network-layers,.classroom-network .view-switch,.classroom-network .inspect-actions,.classroom-network .sr'))return;
       if(['button','input','select','label','script','style'].includes(tag)){
         if(tag==='input'&&n.type==='search'&&n.value)add('note','Filtro de texto: '+n.value);
         return;
@@ -371,6 +866,9 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         originals.forEach((node,i)=>{const c=copies[i];if(!c)return;const style=getComputedStyle(node);for(const property of ['fill','stroke','stroke-width','font-size','font-weight','opacity','fill-opacity','stroke-opacity']){const value=style.getPropertyValue(property);if(value)c.setAttribute(property,value);}if(node.tagName.toLowerCase()==='text'){c.setAttribute('stroke','none');c.setAttribute('stroke-width','0');}c.removeAttribute('tabindex');c.removeAttribute('role');});
         clone.setAttribute('font-family','DejaVu');
         blocks.push({type:'svg',svg:new XMLSerializer().serializeToString(clone)});return;
+      }
+      if(n.matches('.classroom-network .legend')){
+        add('note',[...n.children].filter(c=>!c.hidden).map(c=>c.textContent.trim()).join(' · '));return;
       }
       if(tag==='table'){
         const rows=[...n.rows].filter(r=>!r.hidden).map(r=>[...r.cells].map(c=>clean(text(c))));
@@ -408,7 +906,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     if(!PDFDocument||!fonts||!crypto?.getRandomValues)throw Error('No se pudo iniciar la exportación. Abre el archivo completo CLAVE.html.');
     if(!/^[0-9a-f]{8}(?:-[0-9a-f]{8}){3}$/.test(password)||password===recipient.username)throw Error('Falta la clave independiente del PDF.');
     const owner=[...crypto.getRandomValues(new Uint8Array(32))].map(n=>n.toString(16).padStart(2,'0')).join('');
-    const doc=new PDFDocument({size:'A4',margins:{top:45,bottom:48,left:42,right:42},bufferPages:true,pdfVersion:'1.7ext3',userPassword:password,ownerPassword:owner,permissions:{printing:'highResolution',accessibility:true},info:{Title:'ARCO · Informe de CLAVE',Author:'ARCO',Subject:'Vista consultada'}});
+    const doc=new PDFDocument({size:'A4',margins:{top:45,bottom:48,left:42,right:42},bufferPages:true,pdfVersion:'1.7ext3',userPassword:password,ownerPassword:owner,permissions:{printing:'highResolution',accessibility:true},info:{Title:ui('ARCO · Informe de CLAVE'),Author:'ARCO',Subject:ui('Vista consultada')}});
     const chunks=[];
     const completed=new Promise((resolve,reject)=>{doc.on('data',c=>chunks.push(c));doc.on('error',reject);doc.on('end',()=>{const size=chunks.reduce((n,c)=>n+c.length,0),bytes=new Uint8Array(size);let offset=0;for(const c of chunks){bytes.set(c,offset);offset+=c.length;}resolve(bytes);});});
     const decode=b64=>Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
@@ -425,9 +923,9 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     paragraph('ARCO / CLAVE',{size:10,bold:true,color:'#237575'});
     paragraph(snapshot.title,{size:21,bold:true});
     paragraph(snapshot.context,{size:10});
-    paragraph(snapshot.view,{size:12,bold:true});
-    paragraph((snapshot.synthetic?'DATOS SIMULADOS · ':'')+'Exportado el '+snapshot.date,{size:9,color:'#536870'});
-    paragraph('Incluye la vista seleccionada y los apartados desplegados.',{size:8,color:'#536870'});
+    paragraph(ui(snapshot.view),{size:12,bold:true});
+    paragraph((snapshot.synthetic?ui('DATOS SIMULADOS')+' · ':'')+ui('Exportado el')+' '+snapshot.date,{size:9,color:'#536870'});
+    paragraph(ui('Incluye la vista seleccionada y los apartados desplegados.'),{size:8,color:'#536870'});
     for(const block of snapshot.blocks){
       if(block.type==='keep'){ensure(block.height);
       }else if(block.type==='section'||block.type==='heading'){
@@ -446,7 +944,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         for(let first=1;first<Math.max(cols,2);first+=3){
           const indices=[0,...Array.from({length:Math.min(3,cols-first)},(_,i)=>first+i)];
           const cw=width/indices.length;
-          if(cols>4)paragraph('Tabla · columnas '+(first+1)+'–'+Math.min(cols,first+3),{size:9});
+          if(cols>4)paragraph(ui('Tabla · columnas')+' '+(first+1)+'–'+Math.min(cols,first+3),{size:9});
           const row=(cells,header=false)=>{
             const values=indices.map(i=>String(cells[i]||''));doc.font(header?'DejaVuBold':'DejaVu').fontSize(8);
             const h=Math.max(...values.map(v=>doc.heightOfString(v,{width:cw-12,lineGap:2})))+14;
@@ -617,6 +1115,19 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         p.forEach(e => ancestors.add(e.id));
       }
       for (const e of t.entities) check(ancestors.has(e.id) || paths.get(e.id).some(p => roots.has(p.id)), 'Ámbito de acceso: entidad fuera de las raíces autorizadas.');
+    }
+    for(const i of indicators.values()){
+      const n=i.network;
+      if(i.type!=='network'||!n)continue;
+      if(n.classroom_layer!==undefined)check(['relationships','peer_mentions','mediation'].includes(n.classroom_layer),'Tipo de red del aula no admitido.');
+      if(n.self_nominations===undefined)continue;
+      check(['peer_mentions','mediation'].includes(n.classroom_layer)&&Array.isArray(n.self_nominations)&&n.self_nominations.length<=individuals.length,'Autoselecciones de la red no válidas.');
+      const seen=new Set(),relations=new Set(n.relations.map(r=>r.id));
+      for(const answer of n.self_nominations){
+        exactKeys(answer,['id','relation'],'Autoselección de la red');
+        check(entities.get(answer.id)?.level==='student'&&!seen.has(answer.id)&&(answer.relation===null||relations.has(answer.relation)),'Autoselección fuera de ámbito o duplicada.');
+        seen.add(answer.id);
+      }
     }
     const participation = new Map();
     if (m.network_coverage !== undefined) {
@@ -821,10 +1332,10 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         check(typeof username==='string'&&/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(username),'Nombre de usuario no válido.');
       }
       const identity=payload.recipient;
-      check(typeof identity.value === 'string' && ((identity.type === 'DNI' && /^[0-9]{8}[A-Z]$/.test(identity.value)) || (identity.type === 'DNI_MASKED' && /^[0-9]{2}\\*{2}[0-9]{2}\\*[0-9][A-Z]$/.test(identity.value))), 'DNI del destinatario no válido.');
+      check(typeof identity.value === 'string' && ((payload.version===2&&identity.type==='INTERNAL'&&/^ID:[A-Z0-9]{4,9}$/.test(identity.value)) || (identity.type === 'DNI' && /^[0-9]{8}[A-Z]$/.test(identity.value)) || (identity.type === 'DNI_MASKED' && /^[0-9]{2}\\*{2}[0-9]{2}\\*[0-9][A-Z]$/.test(identity.value))), 'DNI del destinatario no válido.');
       check(!payload.report?.format || payload.report.format === 'ARCO_SERIES', 'Contenido de informe personal no válido.');
       const model = createReport(payload.report);
-      return {...model, permissions:{export_pdf:payload.version===2&&payload.permissions.export_pdf}, recipient: {type:'DNI_MASKED',value:[...identity.value].map((char,index)=>[2,3,6].includes(index)?'*':char).join(''),...(payload.version===2?{username:identity.username}:{})}};
+      return {...model, permissions:{export_pdf:payload.version===2&&payload.permissions.export_pdf}, recipient: identity.type==='INTERNAL'?{...identity}:{type:'DNI_MASKED',value:[...identity.value].map((char,index)=>[2,3,6].includes(index)?'*':char).join(''),...(payload.version===2?{username:identity.username}:{})}};
     }
     if (payload?.format === 'ARCO_SERIES') {
       exactKeys(payload, ['format', 'version', 'reports'], 'Informe de varias olas');
@@ -962,7 +1473,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const relationField = el('label', 'clave-network__field', 'Relación');
     const select = el('select');
     select.append(new Option('Todas las relaciones', ''));
-    relations.forEach(item => select.append(new Option(item.label, item.id)));
+    relations.forEach(item => {const option=new Option(item.label,item.id);if(!model.manifest.synthetic)option.setAttribute('translate','no');select.append(option);});
     relationField.append(select);
     const searchField = el('label', 'clave-network__field', 'Buscar estudiante');
     const search = el('input'); search.type = 'search'; search.placeholder = 'Nombre o código';
@@ -973,7 +1484,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const alternate = button('Otra visualización', 'Otra visualización: agrupar por comunidades'); alternate.setAttribute('aria-pressed','false'); controls.append(alternate);
     zoomBar.append(minus, plus, reset); controls.append(zoomBar); root.append(controls);
     const legend = el('div', 'clave-network__legend');
-    relations.forEach(item => { const part = el('span'); const swatch = el('i'); swatch.style.background = relationColor(item.id); swatch.setAttribute('aria-hidden', 'true'); part.append(swatch, document.createTextNode(item.label)); legend.append(part); });
+    relations.forEach(item => { const part = el('span'); const swatch = el('i'); swatch.style.background = relationColor(item.id); swatch.setAttribute('aria-hidden', 'true'); const caption=el('span','',item.label);if(!model.manifest.synthetic)caption.setAttribute('translate','no');part.append(swatch,caption); legend.append(part); });
     root.append(legend);
     const groupHint=el('p','clave-network__hint');groupHint.hidden=true;root.append(groupHint);
     root.append(el('p', 'clave-network__hint', 'Las flechas van de quien nombra a quien recibe la mención. Un trazo más grueso representa mayor intensidad.'));
@@ -1017,7 +1528,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     listen(canvas, 'pointermove', event => { if (!dragging) return; const factor = layout.size / zoom / canvas.getBoundingClientRect().width; panX = dragging.panX - (event.clientX-dragging.x)*factor; panY = dragging.panY - (event.clientY-dragging.y)*factor; view(); });
     listen(canvas, 'pointerup', () => { dragging = null; }); listen(canvas, 'pointercancel', () => { dragging = null; });
     function openStudent(id) { if (typeof onStudentSelect === 'function') onStudentSelect(id); }
-    function studentButton(id) { const e = entity(model, id); const b = button(e.label || e.id); b.addEventListener('click', () => openStudent(id), { signal: tableController.signal }); return b; }
+    function studentButton(id) { const e = entity(model, id); const b = button(e.label || e.id);b.setAttribute('translate','no'); b.addEventListener('click', () => openStudent(id), { signal: tableController.signal }); return b; }
     function renderTable() {
       if (tableController) tableController.abort(); tableController = new AbortController();
       tbody.replaceChildren(); const start = page * 40;
@@ -1065,7 +1576,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         group.append(svgEl('circle', { cx: p.x, cy: p.y, r: focal ? 13 : 9, fill: communityMode ? layout.communities.get(node.id).color : focal ? '#153f53' : '#fff', stroke: focal ? '#153f53' : node.external ? '#6d7980' : communityMode ? '#fff' : '#167d8d', 'stroke-width': focal ? 3 : 2, 'stroke-dasharray': node.external ? '4 3' : 'none' }));
         const right = Math.cos(p.angle) >= 0;
         const text = svgEl('text', { x: p.x + (communityMode?16:focal ? 0 : right ? 16 : -16), y: p.y + (communityMode?4:focal ? 31 : 4), 'text-anchor': communityMode?'start':focal ? 'middle' : right ? 'start' : 'end', class: 'clave-network__node-label' });
-        const displayLabel = node.label || node.id;
+        text.setAttribute('translate','no');const displayLabel = node.label || node.id;
         text.textContent = displayLabel.length > (communityMode?18:26) ? displayLabel.slice(0, communityMode?17:25) + '…' : displayLabel;
         if (!focal&&!communityMode) text.setAttribute('transform', \`rotate(\${p.angle*180/Math.PI+(right?0:180)} \${p.x} \${p.y})\`);
         const title = svgEl('title'); title.textContent = \`\${node.label || node.id} · \${node.id}\`; group.append(title, text);
@@ -1089,6 +1600,770 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   }
   return { buildGraph, layoutGraph, communityLayout, mount };
 });
+`,`/* Map only documented ARCO network identifiers. Other networks keep their configured view. */
+(function(root,factory){
+  const api=factory();
+  if(typeof module==='object'&&module.exports)module.exports=api;else root.ClaveClassroomData=api;
+})(globalThis,function(){
+  'use strict';
+  const legacy=new Map([
+    ['relaciones','relationships'],['red','relationships']
+  ]);
+  const styles={
+    relationships:{positive:'pos',negative:'neg'},
+    peer_mentions:{mention:'flag'},
+    mediation:{positive:'med',negative:'medNeg'}
+  };
+  function sources(model,room){
+    if(!model.children(room.id).some(child=>child.level==='student'))return [];
+    return model.manifest.indicators.flatMap(ind=>{
+      if(ind.type!=='network'||!ind.levels.includes(room.level))return [];
+      const knownSchoolReport=['buenas_recibidas','malas_recibidas','amistades_emitidas','amistades_recibidas'].some(id=>model.indicators.has(id));
+      const role=ind.network.classroom_layer||(knownSchoolReport&&legacy.get(ind.id)),mapping=styles[role];
+      if(!mapping)return [];
+      const relations=new Map(ind.network.relations.filter(r=>Object.hasOwn(mapping,r.id)).map(r=>[r.id,mapping[r.id]]));
+      return relations.size?[{ind,role,relations}]:[];
+    });
+  }
+  function forRoom(model,room,allowed){
+    const inputs=sources(model,room);
+    if(!inputs.length||!allowed(room.id))return null;
+    const center=model.path(room.id)[0],rooms=new Map(), people=new Map(), layers=new Set(), nominations=new Map();
+    const available=id=>{const levels=model.indicators.get(id)?.levels;return levels?.includes(room.level)&&levels.includes('student');};
+    const selfFlagId=['acoso_declarado','autoseleccion'].find(available);
+    const participationId=['participacion','participation'].find(id=>available(id)&&model.indicators.get(id).type==='categorical');
+    const flagCountId=['menciones_acoso','menciones_recibidas'].find(id=>available(id)&&model.indicators.get(id).type==='scale');
+    const school={rooms,people,layers,edges:[],aggregateFlags:false,hasSelfFlag:Boolean(selfFlagId),hasSelfMediation:false,mediationResponses:0,note:''};
+    for(const entity of model.students(center.id)){
+      if(!allowed(entity.id)||!allowed(entity.parent_id))continue;
+      let group=rooms.get(entity.parent_id);
+      if(!group){
+        const path=model.path(entity.parent_id),cl=path.at(-1),course=path.length>2?path.at(-2).label:'';
+        group={id:cl.id,name:[course,cl.label].filter(Boolean).join(' · '),members:[]};
+        rooms.set(cl.id,group);
+      }
+      const label=entity.label||entity.id;
+      const participation=participationId&&model.value(entity.id,participationId);
+      const flag=selfFlagId&&model.value(entity.id,selfFlagId);
+      const participated=participation?.status==='observed'?
+        ({completa:true,parcial:true,sin_respuesta:false}[participation.value]??null):null;
+      const person={id:entity.id,room:group.id,label,alias:label,pos:0,neg:0,flag:0,med:0,medNeg:0,participated,
+        selfFlag:flag?.status==='observed'?({si:true,no:false}[flag.value]??null):null,selfMediation:null};
+      people.set(person.id,person);group.members.push(person);
+    }
+    const compare=(a,b)=>a.localeCompare(b,'es',{numeric:true});
+    for(const group of rooms.values()){
+      group.members.sort((a,b)=>compare(a.label,b.label)||compare(a.id,b.id));
+      group.members.forEach((p,i)=>{
+        if(Array.from(p.label).length>5)p.alias=String(i+1).padStart(2,'0');
+      });
+      // If a natural code and a numbered label coincide, number the whole classroom.
+      if(new Set(group.members.map(p=>p.alias)).size!==group.members.length)
+        group.members.forEach((p,i)=>{p.alias=String(i+1).padStart(2,'0');});
+    }
+    for(const {ind,role,relations} of inputs){
+      for(const kind of relations.values())layers.add(kind);
+      const own=ind.network.self_nominations;
+      if(own&&role==='peer_mentions')school.hasSelfFlag=true;
+      if(own&&role==='mediation')school.hasSelfMediation=true;
+      if(role==='mediation'){
+        const participation=model.networkParticipation(center.id,ind.id);
+        // Historical reports may contain edge lists without a coverage table.
+        school.mediationResponses=Math.max(school.mediationResponses,participation?.answered??model.edges(ind.id).length);
+      }
+      for(const answer of own||[]){
+        const p=people.get(answer.id);if(!p)continue;
+        if(role==='peer_mentions')p.selfFlag=answer.relation!==null;
+        if(role==='mediation')p.selfMediation=answer.relation===null?'none':relations.get(answer.relation)||null;
+      }
+      for(const r of model.edges(ind.id)){
+        const kind=relations.get(r.relation);
+        if(!kind||!people.has(r.source_id)||!people.has(r.target_id))continue;
+        const key=JSON.stringify([r.source_id,r.target_id,kind]),prev=nominations.get(key),weight=Number(r.weight);
+        if(!prev||weight>prev.weight)nominations.set(key,{from:r.source_id,to:r.target_id,kind,weight});
+      }
+    }
+    for(const e of nominations.values()){
+      e.mutual=nominations.has(JSON.stringify([e.to,e.from,e.kind]));
+      people.get(e.to)[e.kind]++;school.edges.push(e);
+    }
+    if(!layers.has('flag')&&flagCountId&&allowed(center.id)){
+      for(const p of people.values()){
+        const row=model.value(p.id,flagCountId);
+        if(!row||row.raw_value===''||!Number.isSafeInteger(Number(row.raw_value))||Number(row.raw_value)<0)continue;
+        p.reportedFlags=Number(row.raw_value);p.flag=p.reportedFlags;school.aggregateFlags=true;
+      }
+    }
+    if(!layers.has('flag')&&(selfFlagId||flagCountId))
+      school.note='Este informe no incluye el detalle de quién nombró a quién en la pregunta de acoso.';
+    return school;
+  }
+  return {sources,forRoom};
+});
+`,`/* Classroom projection and stable geometry. All inputs are already scoped to a report. */
+(function(root,factory){
+  const api=factory();
+  if(typeof module==='object'&&module.exports)module.exports=api;else root.ClaveClassroomLayout=api;
+})(globalThis,function(){
+  'use strict';
+  const collator=new Intl.Collator('es',{numeric:true,sensitivity:'base'});
+  const compare=(a,b)=>collator.compare(String(a),String(b));
+  function view(s,roomId){
+    const room=s.rooms.get(roomId),others=new Map(),internal=[];
+    const localCounts=new Map(room.members.map(p=>[p.id,{pos:0,neg:0,flag:0,med:0,medNeg:0}]));
+    const incoming=s.edges.filter(e=>localCounts.has(e.to));
+    for(const edge of incoming){
+      if(localCounts.has(edge.from)){
+        internal.push(edge);
+        localCounts.get(edge.to)[edge.kind]++;
+      }else{
+        const origin=s.people.get(edge.from).room;
+        if(!others.has(origin))others.set(origin,{room:s.rooms.get(origin),edges:[]});
+        others.get(origin).edges.push(edge);
+      }
+    }
+    return {room,incoming,internal,localCounts,external:[...others.values()].sort((a,b)=>compare(a.room.name,b.room.name))};
+  }
+  const coreRadius=16;
+  function ringWidth(count){
+    return count>0 ? 2.6+3.2*(Math.log2(1+count)-1) : 0;
+  }
+  function mediatorWidth(count){
+    return count>0?2.6+1.9*Math.log2(count):0;
+  }
+  function footprint(flag){
+    return coreRadius+(flag>0?2+ringWidth(flag):1);
+  }
+  function mediationFootprint(good=0,poor=0){
+    const inner=coreRadius+(good>0?2+mediatorWidth(good):1);
+    return poor>0?inner+2+mediatorWidth(poor):inner;
+  }
+  function maxFootprint(person){
+    return Math.max(footprint(person.flag),mediationFootprint(person.med,person.medNeg));
+  }
+  function fraction(seed){
+    let h=2166136261;
+    for(const ch of seed)h=Math.imul(h^ch.charCodeAt(0),16777619);
+    h=Math.imul(h^(h>>>16),0x85ebca6b);
+    h=Math.imul(h^(h>>>13),0xc2b2ae35);
+    return ((h^(h>>>16))>>>0)/4294967296;
+  }
+  function midranks(people,kind){
+    const sorted=people.map(p=>p[kind]).sort((a,b)=>a-b);
+    const ranks=new Map();
+    for(let first=0;first<sorted.length;){
+      let after=first+1;
+      while(after<sorted.length&&sorted[after]===sorted[first])after++;
+      ranks.set(sorted[first],sorted.length===1?0.5:(first+after-1)/(2*(sorted.length-1)));
+      first=after;
+    }
+    return ranks;
+  }
+  function layout(view,reverse=false){
+    const people=view.room.members, left=153, top=14, width=710;
+    const maxRadius=Math.max(...people.map(maxFootprint));
+    const pad=maxRadius+16, pitch=2*maxRadius+19, usableW=width-2*pad;
+    const columns=Math.max(2,Math.floor(usableW/pitch+0.5));
+    const height=Math.max(318,2*pad+(Math.ceil(people.length/columns)-1)*pitch,
+                          Math.ceil(view.external.length/2)*62+20);
+    const usableH=height-2*pad,rows=Math.max(Math.ceil(people.length/columns),Math.floor(usableH/pitch+1e-8)+1);
+    const dx=usableW/(columns-0.5),dy=rows===1?0:usableH/(rows-1);
+    const slots=[];
+    for(let row=0;row<rows;row++){
+      for(let col=0;col<columns;col++){
+        const k=row+'/'+col;
+        slots.push({x:left+pad+(col+0.5*(row%2))*dx+(fraction('x'+k)-0.5)*5,
+                    y:top+pad+(rows===1?usableH/2:row*dy)+(fraction('y'+k)-0.5)*5});
+      }
+    }
+    const xRank=midranks(people,'neg'),yRank=midranks(people,'pos');
+    const points=people.map(p=>{
+      const rx=1-xRank.get(p.neg),ry=1-yRank.get(p.pos);
+      // Stable offsets break ties; toggles never enter this calculation.
+      const ax=left+pad+8+rx*(usableW-16)+(fraction('x:'+p.id)-0.5)*14;
+      const ay=top+pad+8+ry*(usableH-16)+(fraction('y:'+p.id)-0.5)*14;
+      return {id:p.id,ax,ay,r:maxFootprint(p),priority:Math.hypot(rx-0.5,ry-0.5)};
+    }).sort((a,b)=>b.priority-a.priority||compare(a.id,b.id));
+    // Start on separated, staggered seats, then approach the observed ranks
+    // only when the entire visible ring still has clearance from its neighbours.
+    for(const p of points){
+      let best=0,score=Infinity;
+      slots.forEach((s,i)=>{const dist=(s.x-p.ax)**2+(s.y-p.ay)**2;if(dist<score){best=i;score=dist;}});
+      Object.assign(p,slots.splice(best,1)[0]);
+    }
+    const gap=11;
+    for(let pass=0;pass<12;pass++){
+      let moved=false;
+      for(const p of points){
+        if(Math.hypot(p.ax-p.x,p.ay-p.y)<0.35)continue;
+        for(const step of [0.65,0.32,0.15,0.07]){
+          const x=p.x+(p.ax-p.x)*step, y=p.y+(p.ay-p.y)*step;
+          if(points.some(q=>q!==p&&Math.hypot(x-q.x,y-q.y)<p.r+q.r+gap))continue;
+          p.x=x;p.y=y;moved=true;break;
+        }
+      }
+      if(!moved)break;
+    }
+    const W=2*left+width,H=2*top+height,positions=new Map(),ports=new Map();
+    for(const p of points)positions.set(p.id,{x:reverse?W-p.x:p.x,y:p.y});
+    for(const side of [0,1]){
+      const group=view.external.filter((_,i)=>i%2===side);
+      group.forEach((d,i)=>ports.set(d.room.id,{x:side?W-63:63,y:top+height*(i+1)/(group.length+1),side}));
+    }
+    return {W,H,positions,ports,field:{x:left,y:top,width,height}};
+  }
+  return {compare,view,layout,coreRadius,ringWidth,mediatorWidth,footprint,mediationFootprint,maxFootprint};
+});
+`,`/* Native classroom figure. CLAVE supplies only the selected wave and allowed cohort. */
+(function(){
+'use strict';
+function mount(host,{school,roomId,onRoom,onStudent,state,saveState}){
+  const RedAula=window.ClaveClassroomLayout;
+  host.classList.add('classroom-network');
+  host.append(document.getElementById('classroom-network-template').content.cloneNode(true));
+  const $=id=>host.querySelector('#cn-'+id), svgNS='http://www.w3.org/2000/svg';
+  const relationKinds=['pos','neg','flag'], medKinds=['med','medNeg'], kinds=[...relationKinds,...medKinds];
+  const names={pos:'Relación positiva',neg:'Relación negativa',flag:'Posible acoso señalado',med:'Buena mediación',medNeg:'Mala mediación'};
+  const ink={pos:'#288174',neg:'#9a631f',flag:'#b43a4b',med:'#27774e',medNeg:'#ac8300'};
+  const initialLayer=['flag','pos','neg'].find(k=>school.layers.has(k));
+  const active=new Set((state?.active??[initialLayer]).filter(k=>school.layers.has(k)));
+  const medActive=new Set((state?.mediators??medKinds).filter(k=>school.layers.has(k)));
+  let mode=state?.mode||(initialLayer?'relations':'mediation');
+  const inMediation=()=>mode==='mediation';
+  const hiddenByMode={relations:new Set(state?.hidden?.relations),mediation:new Set(state?.hidden?.mediation)};
+  const outsideByMode={relations:true,mediation:true,...state?.outside};
+  let mutedOrigins;
+  let chosen=state?.chosen??null,flipped=state?.flipped??false,fit=state?.fit??false,previousWidth=0;
+  const graph=RedAula.view(school,roomId);
+  let geo=RedAula.layout(graph,flipped);
+  const map=$('map'),scroll=$('scroll'),tokens=new Map();
+  function svg(t,attrs={},value){const el=document.createElementNS(svgNS,t);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(value!==undefined)el.textContent=value;return el;}
+  function h(t,cls,txt){const el=document.createElement(t);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
+  function st(kind,id){return kind+':'+id;}
+  function quantity(n,one,many){return n+' '+(n===1?one:many);}
+  function notify(txt){$('announcement').textContent=txt;}
+  function restoreRoomFilters(){
+    mutedOrigins=hiddenByMode[mode];
+    $('hiddenSources').open=false;
+  }
+  function setMode(next){
+    if(mode===next)return;
+    outsideByMode[mode]=$('outside').checked;
+    mode=next;
+    $('outside').checked=outsideByMode[mode];
+    restoreRoomFilters();
+    render();
+    notify((inMediation()?'Mediación':'Relaciones y acoso')+' · '+graph.room.name);
+  }
+  function populatePicker(rooms){
+    const sel=$('pick');sel.replaceChildren(new Option('Seleccionar…',''));
+    function addGroup(title,list){const group=document.createElement('optgroup');group.label=title;for(const [token,label] of list){
+      const option=new Option(label,token);if(token.startsWith('s:'))option.setAttribute('translate','no');group.append(option);
+    }if(list.length)sel.append(group);}
+    addGroup('Estudiantes',graph.room.members.map(p=>[st('s',p.id),p.alias===p.label?p.label:p.alias+' · '+p.label]));
+    addGroup('Otras aulas',rooms.map(x=>[st('r',x.room.id),x.room.name]));
+  }
+  function onChoice(key,announce=true){
+    chosen=key||null;render();
+    if(announce)notify(chosen?$('detailTitle').textContent:'Selección quitada');
+  }
+  function svgAction(group,token){
+    group.setAttribute('role','button');group.setAttribute('tabindex','0');group.setAttribute('aria-pressed',String(chosen===token));group.setAttribute('data-token',token);
+    tokens.set(token,group);group.addEventListener('click',()=>onChoice(chosen===token?null:token));
+    group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();const next=chosen===token?null:token;onChoice(next);tokens.get(token)?.focus({preventScroll:true});}});
+  }
+  const endpointToken=id=>{const r=school.people.get(id).room;return r===graph.room.id?st('s',id):st('r',r);};
+  const matches=e=>!chosen||endpointToken(e.from)===chosen||endpointToken(e.to)===chosen;
+  const crossEnabled=()=>$('outside').checked;
+  function sourceScope(){
+    if(!crossEnabled())return {sources:[],edges:graph.internal,counts:graph.localCounts};
+    if(!mutedOrigins.size)return {sources:graph.external,edges:graph.incoming,counts:school.people};
+
+    const sources=graph.external.filter(({room})=>!mutedOrigins.has(room.id));
+    const edges=graph.internal.slice();
+    const counts=new Map(Array.from(graph.localCounts,([id,within])=>[id,{...within}]));
+    for(const source of sources){
+      for(const edge of source.edges){
+        edges.push(edge);
+        counts.get(edge.to)[edge.kind]++;
+      }
+    }
+    return {sources,edges,counts};
+  }
+  function hideSelectedRoom(focusId){
+    if(!chosen?.startsWith('r:'))return;
+    const id=chosen.slice(2);
+    mutedOrigins.add(id);
+    chosen=null;
+    render();
+    notify(school.rooms.get(id).name+' oculta en la red de '+graph.room.name+'.');
+    $(focusId).focus({preventScroll:true});
+  }
+  function restoreRoom(id){
+    mutedOrigins.delete(id);
+    render();
+    notify('Se vuelve a incluir '+school.rooms.get(id).name+' en la red de '+graph.room.name+'.');
+    $(mutedOrigins.size?'hiddenSummary':'outside').focus({preventScroll:true});
+  }
+  function updateRoomControls(){
+    const hide=$('hideOnMap');
+    hide.hidden=!chosen?.startsWith('r:');
+    if(!hide.hidden)hide.textContent='Ocultar '+school.rooms.get(chosen.slice(2)).name;
+    const panel=$('hiddenSources'),list=$('restoreList');
+    list.replaceChildren();
+    panel.hidden=!crossEnabled()||mutedOrigins.size===0;
+    if(panel.hidden){panel.open=false;return;}
+    $('hiddenSummary').textContent='Aulas ocultas ('+mutedOrigins.size+')';
+    for(const {room} of graph.external){
+      if(!mutedOrigins.has(room.id))continue;
+      const button=h('button','link','Mostrar '+room.name);
+      button.type='button';
+      button.addEventListener('click',()=>restoreRoom(room.id));
+      list.append(button);
+    }
+  }
+  function visibleMention(edge){
+    if(inMediation())return medActive.has(edge.kind);
+    return active.has(edge.kind)&&(!$('mutual').checked||edge.mutual);
+  }
+  function visibleRooms(sources){
+    return sources.map(({room,edges})=>({room,count:edges.filter(visibleMention).length}))
+      .filter(entry=>entry.count>0);
+  }
+  function defs(){
+    const defs=svg('defs');
+    for(const kind of (inMediation()?medKinds:relationKinds)){const marker=svg('marker',{id:'cn-head-'+kind,markerUnits:'userSpaceOnUse',markerWidth:13,markerHeight:13,refX:6.4,refY:3.5,orient:'auto',viewBox:'0 0 7 7'});marker.append(svg('path',{d:'M0.7 0.7 L6.4 3.5 L0.7 6.3 Z',fill:ink[kind]}));defs.append(marker);}
+    return defs;
+  }
+  function label(layer,x,y,text,attrs={}){layer.append(svg('text',Object.assign({x,y,fill:'#536972','font-size':11,'font-weight':650},attrs),text));}
+  function bundleEdges(visible){
+    const groups=new Map(),parallels=new Map(),varyWidth=$('intensity').checked;
+    for(const e of visible){
+      const strength=varyWidth&&(e.kind==='pos'||e.kind==='neg')?e.weight:0;
+      const a=endpointToken(e.from),b=endpointToken(e.to),id=JSON.stringify([a,b,e.kind,strength]);
+      if(!groups.has(id))groups.set(id,{from:a,to:b,kind:e.kind,strength,count:0});
+      groups.get(id).count++;
+    }
+    for(const bundle of groups.values()){
+      const id=JSON.stringify([bundle.from,bundle.to].sort());
+      if(!parallels.has(id))parallels.set(id,[]);parallels.get(id).push(bundle);
+    }
+    for(const peers of parallels.values()){
+      peers.sort((a,b)=>RedAula.compare(a.from,b.from)||kinds.indexOf(a.kind)-kinds.indexOf(b.kind)||a.strength-b.strength);
+      peers.forEach((b,i)=>{b.offset=(i-(peers.length-1)/2)*22+(peers.length===1?5:0);});
+    }
+    return [...groups.values()];
+  }
+  function nodeRadius(counts){
+    if(!inMediation())return RedAula.footprint(counts.flag);
+    return RedAula.mediationFootprint(medActive.has('med')?counts.med:0,medActive.has('medNeg')?counts.medNeg:0);
+  }
+  function point(token,kind,leaving,counts){
+    const id=token.slice(2);
+    if(token[0]==='s'){
+      const received=counts.get(id);
+      return {...geo.positions.get(id),r:nodeRadius(received)};
+    }
+    const p=geo.ports.get(id);
+    const channel=inMediation()?(kind==='med'?-4:4):(relationKinds.indexOf(kind)-1)*8;
+    return {x:p.x+(p.side?-52:52),y:p.y+channel+(leaving?-2:2),r:3};
+  }
+  let routeGeometry;
+  function routesForLayout(){
+    if(routeGeometry?.layout===geo)return routeGeometry;
+    // The layout leaves 11 units between the largest student rings. Disks with
+    // this margin stay disjoint and leave room for the arrowhead and stroke.
+    const disks=graph.room.members.map(p=>({
+      ...geo.positions.get(p.id),token:st('s',p.id),r:RedAula.maxFootprint(p)+5.35
+    }));
+    routeGeometry={layout:geo,disks,paths:new Map()};
+    return routeGeometry;
+  }
+  const xy=p=>p.x+' '+p.y;
+  const between=(a,b,t)=>({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t});
+  function onRay(p,angle,radius){
+    return {x:p.x+Math.cos(angle)*radius,y:p.y+Math.sin(angle)*radius};
+  }
+  function quadraticPoints(start,control,end){
+    // Equal parameter steps bound the curve-to-chord error to 0.25 units.
+    const bend=Math.hypot(start.x-2*control.x+end.x,start.y-2*control.y+end.y);
+    const steps=Math.max(1,Math.ceil(Math.sqrt(bend)));
+    const pts=[start];
+    for(let i=1;i<steps;i++){
+      const t=i/steps;
+      pts.push(between(between(start,control,t),between(control,end,t),t));
+    }
+    pts.push(end);
+    return pts;
+  }
+  function insideInterval(a,b,disk){
+    const dx=b.x-a.x,dy=b.y-a.y,len2=dx*dx+dy*dy;
+    if(!len2)return null;
+    const px=disk.x-a.x,py=disk.y-a.y;
+    const centre=(px*dx+py*dy)/len2,perp=px*dy-py*dx;
+    const span2=(disk.r*disk.r-perp*perp/len2)/len2;
+    if(span2<=0)return null;
+    const span=Math.sqrt(span2),lo=Math.max(0,centre-span),hi=Math.min(1,centre+span);
+    return hi-lo>1e-8?[lo,hi]:null;
+  }
+  function crossings(points,disks){
+    const hits=[];
+    for(const disk of disks){
+      let previous;
+      for(let i=0;i<points.length-1;i++){
+        const cut=insideInterval(points[i],points[i+1],disk);
+        if(!cut)continue;
+        const first=i+cut[0],last=i+cut[1];
+        if(previous&&first<=previous.last+1e-7)previous.last=last;
+        else{previous={disk,first,last};hits.push(previous);}
+      }
+    }
+    return hits.sort((a,b)=>a.first-b.first);
+  }
+  function pathAroundDisks(points,disks){
+    const path=['M '+xy(points[0])];
+    function at(step){
+      const i=Math.min(points.length-2,Math.floor(step));
+      return between(points[i],points[i+1],step-i);
+    }
+    function clearSection(start,end){
+      if(end<=start+1e-8)return;
+      for(let i=Math.floor(start)+1;i<end-1e-8;i++)path.push('L '+xy(points[i]));
+      path.push('L '+xy(at(end)));
+    }
+    let cursor=0;
+    for(const {disk,first,last} of crossings(points,disks)){
+      clearSection(cursor,first);
+      const entry=at(first),exit=at(last);
+      const turn=(entry.x-disk.x)*(exit.y-disk.y)-(entry.y-disk.y)*(exit.x-disk.x);
+      path.push('A '+disk.r+' '+disk.r+' 0 0 '+(turn>=0?1:0)+' '+xy(exit));
+      cursor=last;
+    }
+    clearSection(cursor,points.length-1);
+    return path.join(' ');
+  }
+  function clearArrival(target,angle,disks){
+    const end=onRay(target,angle,target.r+1.7),tail=onRay(target,angle,target.r+13.7);
+    if(disks.some(disk=>insideInterval(tail,end,disk)))return null;
+    return {end,tail};
+  }
+  function routeBetween(a,z,offset,disks){
+    const dx=z.x-a.x,dy=z.y-a.y,length=Math.hypot(dx,dy)||1;
+    const minX=Math.min(a.x,z.x,geo.field.x),maxX=Math.max(a.x,z.x,geo.field.x+geo.field.width);
+    const side=Math.sign(offset)||1;
+    let first,best;
+    for(const extra of [0,28,-28,56,-56]){
+      const bend=offset+side*extra;
+      const c={x:Math.max(minX,Math.min(maxX,(a.x+z.x)/2-dy*bend/length)),
+               y:Math.max(7,Math.min(geo.H-7,(a.y+z.y)/2+dx*bend/length))};
+      const start=onRay(a,Math.atan2(c.y-a.y,c.x-a.x),a.r+1);
+      const angle=Math.atan2(c.y-z.y,c.x-z.x);
+      if(!first)first={start,c,angle};
+      const arrival=clearArrival(z,angle,disks);
+      if(!arrival)continue;
+      const points=quadraticPoints(start,c,arrival.end);
+      const hits=crossings(points,disks).length;
+      if(!hits)return 'M '+xy(start)+' Q '+xy(c)+' '+xy(arrival.end);
+      if(!best||hits<best.hits)best={start,c,...arrival,hits};
+    }
+    if(!best){
+      // Approach a crowded destination from a free angle with space for its tip.
+      for(let step=0;step<72&&!best;step++){
+        const delta=Math.ceil(step/2)*(step%2?1:-1)*Math.PI/36;
+        const arrival=clearArrival(z,first.angle+delta,disks);
+        if(arrival)best={...first,...arrival};
+      }
+    }
+    if(!best){
+      // A custom layout with a completely enclosed destination can still show
+      // the edge; the current fixed layout reserves a gap between all students.
+      const end=onRay(z,first.angle,z.r+1.7);
+      return pathAroundDisks(quadraticPoints(first.start,first.c,end),disks);
+    }
+    const points=quadraticPoints(best.start,best.c,best.tail);
+    return pathAroundDisks(points,disks)+' L '+xy(best.end);
+  }
+  function edgePath(b,counts){
+    const a=point(b.from,b.kind,true,counts),z=point(b.to,b.kind,false,counts);
+    const routing=routesForLayout(),key=JSON.stringify([b.from,b.to,b.kind,b.offset,a.r,z.r]);
+    let path=routing.paths.get(key);
+    if(path===undefined){
+      const disks=routing.disks.filter(d=>d.token!==b.from&&d.token!==b.to);
+      path=routeBetween(a,z,b.offset*(b.from<b.to?1:-1),disks);
+      routing.paths.set(key,path);
+    }
+    return path;
+  }
+  function drawEdges(layer,all,counts){
+    const busy=all.length>90;
+    for(const kind of kinds) for(const b of all){
+      if(b.kind!==kind)continue;
+      const related=!chosen||chosen===b.from||chosen===b.to;
+      const opacity=!related?0.065:chosen?0.98:busy?({pos:0.22,neg:0.44,flag:0.73,med:0.35,medNeg:0.60})[kind]:({pos:0.47,neg:0.68,flag:0.88,med:0.60,medNeg:0.86})[kind];
+      const width=kind==='flag'?2.2+Math.min(1.6,Math.log2(b.count)*0.33):b.strength===2?4.1:1.6;
+      const sw=width+(chosen&&related?0.6:0);
+      const path=svg('path',{d:edgePath(b,counts),fill:'none',stroke:ink[kind],'stroke-width':sw,opacity,'marker-end':'url(#cn-head-'+kind+')','stroke-linecap':'round','stroke-linejoin':'round','data-kind':kind,'data-strength':b.strength,'data-from':b.from,'data-to':b.to,'data-count':b.count});
+      const dash=kind==='flag'?'1.3 4.1':kind==='neg'?(b.strength===2?'9 7':'6 4'):kind==='medNeg'?'7 5':'';
+      if(dash)path.setAttribute('stroke-dasharray',dash);
+      layer.append(path);
+    }
+  }
+  function hasPeerCount(person){
+    return school.layers.has('flag')||(school.aggregateFlags&&Number.isInteger(person.reportedFlags)&&crossEnabled()&&!mutedOrigins.size);
+  }
+  function selfSummary(p){
+    if(p.selfFlag===null)return 'Pregunta de acoso sin respuesta';
+    return p.selfFlag?'Se incluyó en la lista de acoso':'No se incluyó en la lista de acoso';
+  }
+  function mediationAvailability(){
+    return 'No constan respuestas de mediación en el ámbito consultado.';
+  }
+  function selfMediationText(p){
+    if(p.selfMediation===null)return 'Sin respuesta propia de mediación confirmada';
+    if(p.selfMediation==='none')return 'No se incluyó en la pregunta de mediación';
+    if(!medActive.has(p.selfMediation))return '';
+    return p.selfMediation==='med'?'Se valoró con buena mediación':'Se valoró con mala mediación';
+  }
+  function mediationCountText(count,kind){
+    return quantity(count,'persona le nombra','personas le nombran')+(kind==='med'?' por buena mediación':' por mala mediación');
+  }
+  function participationText(person){
+    if(person.participated===null)return 'Participación no disponible en este informe';
+    return person.participated?'Ha participado en la encuesta':'Sin respuestas a la encuesta';
+  }
+  function appendRing(group,css,radius,width,color,absent){
+    const ring=svg('circle',{class:css,r:radius,fill:'none',stroke:color,'stroke-width':width});
+    if(absent)ring.setAttribute('stroke-dasharray','5 4');
+    group.append(ring);
+  }
+  function drawNodes(layer,visible,countsByStudent){
+    const neighbors=new Set(),mediation=inMediation();
+    if(chosen)for(const e of visible.filter(matches)){neighbors.add(endpointToken(e.from));neighbors.add(endpointToken(e.to));}
+    for(const p of graph.room.members){
+      const counts=countsByStudent.get(p.id),coords=geo.positions.get(p.id),token=st('s',p.id),focus=token===chosen;
+      const peers=mediation?0:counts.flag,selfFlag=!mediation&&p.selfFlag===true;
+      const good=mediation&&medActive.has('med')?counts.med:0,poor=mediation&&medActive.has('medNeg')?counts.medNeg:0;
+      const own=mediation&&medActive.has(p.selfMediation)?p.selfMediation:null;
+      const labels=[p.alias===p.label?p.label:p.alias+' · '+p.label];
+      if(mediation){
+        if(!school.mediationResponses)labels.push(mediationAvailability());
+        else{
+          const self=school.hasSelfMediation?selfMediationText(p):'';
+          if(self)labels.push(self);
+          for(const k of medKinds)if(medActive.has(k))labels.push(mediationCountText(counts[k],k));
+        }
+      }else{
+        if(school.layers.has('pos'))labels.push(quantity(counts.pos,'positiva recibida','positivas recibidas'));
+        if(school.layers.has('neg'))labels.push(quantity(counts.neg,'negativa recibida','negativas recibidas'));
+        if(school.hasSelfFlag)labels.push(selfSummary(p));
+        if(hasPeerCount(p))labels.push(quantity(peers,'mención de posible acoso de otra persona','menciones de posible acoso de otras personas'));
+      }
+      labels.push(participationText(p));
+      const g=svg('g',{transform:'translate('+coords.x+' '+coords.y+')',class:'shape student'+(focus?' selected':''),'aria-label':labels.join(' · ')});
+      g.append(svg('title',{},labels.join('\\n')),svg('circle',{r:nodeRadius(counts)+3,class:'focus'}));
+      const dim=chosen&&!focus&&!neighbors.has(token);
+      const fill=selfFlag?'#ab3441':own==='med'?ink.med:own==='medNeg'?'#f2ca47':'#fff';
+      const stroke=selfFlag?'#a53043':own==='med'?'#205d40':own==='medNeg'?'#856706':peers&&p.participated!==false?'none':dim?'#98afb3':'#52747c';
+      const core=svg('circle',{class:'student-core',r:RedAula.coreRadius,fill,stroke,'stroke-width':p.participated?1.7:2.1});
+      if(p.participated===false)core.setAttribute('stroke-dasharray','4 3.5');
+      g.append(core);
+      if(peers){
+        const width=RedAula.ringWidth(peers);
+        appendRing(g,'peer-ring',RedAula.coreRadius+2+width/2,width,'#ad3447',p.participated===false);
+      }
+      if(good){
+        const width=RedAula.mediatorWidth(good);
+        appendRing(g,'med-positive-ring',RedAula.coreRadius+2+width/2,width,ink.med,p.participated===false);
+      }
+      if(poor){
+        const width=RedAula.mediatorWidth(poor);
+        appendRing(g,'med-negative-ring',RedAula.mediationFootprint(good,poor)-width/2,width,ink.medNeg,p.participated===false);
+      }
+      const textInk=selfFlag||own==='med'?'#fff':own==='medNeg'?'#453600':peers?'#812f40':dim?'#596d74':'#1c4350';
+      g.append(svg('text',{'text-anchor':'middle',y:3.8,'font-size':p.alias.length>3?8.5:10.5,'font-weight':800,fill:textInk ,translate:'no'},p.alias));
+      svgAction(g,token);layer.append(g);
+    }
+  }
+
+  function drawRooms(layer,rooms){
+    for(const d of rooms){
+      const p=geo.ports.get(d.room.id),token=st('r',d.room.id),selected=token===chosen,inside=p.side?-52:52;
+      const g=svg('g',{transform:'translate('+p.x+' '+p.y+')',class:'shape external'+(selected?' selected':''),'aria-label':'Desde '+d.room.name+' hacia '+graph.room.name+', '+quantity(d.count,'mención visible','menciones visibles')});
+      g.append(svg('title',{},d.room.name+'\\nVer las menciones u ocultar esta aula'));
+      g.append(svg('rect',{x:-54,y:-23,width:108,height:46,rx:10,class:'focus'}));
+      g.append(svg('rect',{x:-51,y:-20,width:102,height:40,rx:8,fill:'#edf3f4',stroke:'#b0c6ca','stroke-width':1.4}));
+      g.append(svg('circle',{cx:inside,cy:0,r:2.5,fill:'#71969a'}));
+      const title=d.room.name;
+      label(g,0,-1,title,{'text-anchor':'middle',fill:'#254b56','font-size':Math.min(12,Math.max(7,145/title.length)),'font-weight':780});
+      label(g,0,13,quantity(d.count,'mención','menciones'),{'text-anchor':'middle','font-size':10.3});
+      svgAction(g,token);layer.append(g);
+    }
+  }
+  function descriptor(id){const p=school.people.get(id);return p.label+' · '+school.rooms.get(p.room).name;}
+  function detail(visible,scope){
+    const content=$('detailContent'),chooser=$('pick');content.replaceChildren();
+    $('clearSelection').hidden=!chosen;chooser.value=chosen||'';
+    $('detailTitle').removeAttribute('translate');
+    if(!chosen){$('detailTitle').textContent='Explorar conexiones';$('detailHint').textContent='Selecciona un estudiante del aula o un aula lateral.';return;}
+    const local=chosen[0]==='s',id=chosen.slice(2);
+    if(local){
+      const p=school.people.get(id);$('detailTitle').textContent=p.label;$('detailTitle').setAttribute('translate','no');
+      const counts=scope.counts.get(p.id);
+      const where=school.aggregateFlags&&crossEnabled()&&!mutedOrigins.size?'en el centro':!scope.sources.length?'en esta aula':'desde las aulas incluidas';
+      const hint=$('detailHint'),totals=h('div','totals');
+      hint.replaceChildren(h('span',null,graph.room.name));
+      const self=inMediation()?(school.mediationResponses&&school.hasSelfMediation?selfMediationText(p):''):(school.hasSelfFlag?selfSummary(p):'');
+      if(self)hint.append(h('span',null,self));
+      if(inMediation()&&!school.mediationResponses){
+        totals.append(h('span',null,mediationAvailability()));
+      }else{
+        totals.append(h('span',null,(!inMediation()&&$('mutual').checked?'Todas las menciones recibidas ':'Menciones recibidas ')+where));
+        const measures=inMediation()?[['med','por buena mediación'],['medNeg','por mala mediación']]:
+                         [['flag','de posible acoso por otras personas'],['neg','negativas'],['pos','positivas']];
+        for(const [k,title] of measures){
+          if((k==='flag'?!hasPeerCount(p):!school.layers.has(k))||(inMediation()?!medActive.has(k):k!=='flag'&&!active.has(k)))continue;
+          const item=h('span');item.dataset.measure=k;
+          item.append(h('b',null,String(counts[k])),document.createTextNode(' '+title));totals.append(item);
+        }
+      }
+      content.append(totals);
+    }else{
+      const r=school.rooms.get(id);$('detailTitle').textContent='Conexiones con '+r.name;
+      $('detailHint').textContent='Menciones desde '+r.name+' hacia '+graph.room.name+'.';
+      const actions=h('div','room-actions');
+      const hide=h('button','link','Ocultar esta aula');
+      hide.type='button';hide.addEventListener('click',()=>hideSelectedRoom('pick'));
+      const open=h('button','link open-room','Abrir esta aula');
+      open.type='button';open.addEventListener('click',()=>onRoom(id));
+      actions.append(hide,open);content.append(actions);
+    }
+    if(!inMediation()||school.mediationResponses)appendMentions(content,visible.filter(matches));
+    if(local){
+      const open=h('button','link open-person','Abrir ficha individual');
+      open.type='button';open.addEventListener('click',()=>onStudent(id));content.append(open);
+      content.append(h('p','participation',participationText(school.people.get(id))));
+    }
+  }
+  function appendMentions(content,matching){
+    if(!matching.length){
+      content.append(h('p','empty',inMediation()?'No hay nominaciones de mediación para esta selección con estos filtros.':'La selección no tiene flechas con estos filtros.'));return;
+    }
+    matching.sort((a,b)=>RedAula.compare(descriptor(a.from),descriptor(b.from))||RedAula.compare(descriptor(a.to),descriptor(b.to))||kinds.indexOf(a.kind)-kinds.indexOf(b.kind));
+    const list=h('ul','mentions');list.tabIndex=0;list.setAttribute('aria-label','Quién nombra a quién');
+    for(const e of matching){
+      const from=h('div',null,'Quién nombra '),to=h('div',null,'A quién ');
+      const sender=h('strong','mention-from',descriptor(e.from)),receiver=h('strong','mention-to',descriptor(e.to));
+      sender.setAttribute('translate','no');receiver.setAttribute('translate','no');from.append(sender);to.append(receiver);
+      let label=names.flag;
+      if(e.kind==='med')label=e.weight===2?'Muy buena mediación':'Buena mediación';
+      if(e.kind==='medNeg')label=e.weight===2?'Muy mala mediación':'Mala mediación';
+      if(e.kind==='neg')label=e.weight===2?'Muy mala relación':'Mala relación';
+      if(e.kind==='pos')label=e.weight===2?'Muy buena relación':'Buena relación';
+      const item=h('li');
+      item.append(from,to,h('div','mention-kind type-'+e.kind,label));
+      list.append(item);
+    }
+    content.append(list);
+  }
+  function render(){
+    tokens.clear();
+    const scope=sourceScope(),visible=scope.edges.filter(visibleMention),rooms=visibleRooms(scope.sources);
+    const mediation=inMediation(),hasRelations=!mediation&&(active.has('pos')||active.has('neg'));
+    host.classList.toggle('mediation-view',mediation);
+    $('relationsView').setAttribute('aria-pressed',String(!mediation));
+    $('mediationView').setAttribute('aria-pressed',String(mediation));
+    $('relationLayers').hidden=mediation;
+    $('mediationLayers').hidden=!mediation;
+    $('mutualOption').hidden=mediation;
+    $('intensityOption').hidden=!hasRelations;
+    $('strengthKey').hidden=!hasRelations||!$('intensity').checked;
+    for(const key of host.querySelectorAll('.flag-key'))key.hidden=mediation||!(school.layers.has('flag')||school.aggregateFlags&&crossEnabled()&&!mutedOrigins.size);
+    for(const key of host.querySelectorAll('.med-key')){
+      const kind=key.querySelector('.med-good')?'med':'medNeg';
+      key.hidden=!mediation||!school.layers.has(kind)||!school.mediationResponses;
+    }
+    host.querySelector('.self-flag-key').hidden=mediation||!school.hasSelfFlag;
+    host.querySelector('.med-self-key').hidden=!mediation||!school.hasSelfMediation;
+    for(const button of $('mediationLayers').querySelectorAll('button')){
+      button.disabled=!school.layers.has(button.dataset.medKind);
+      button.setAttribute('aria-pressed',String(medActive.has(button.dataset.medKind)));
+    }
+    for(const button of $('relationLayers').querySelectorAll('button')){
+      button.disabled=!school.layers.has(button.dataset.kind);
+      button.setAttribute('aria-pressed',String(active.has(button.dataset.kind)));
+    }
+    $('relationsView').disabled=!relationKinds.some(k=>school.layers.has(k));
+    $('mediationView').disabled=!medKinds.some(k=>school.layers.has(k));
+    $('outside').disabled=!graph.external.length&&!school.aggregateFlags;
+    $('absenceKey').hidden=!graph.room.members.some(p=>p.participated===false);
+    const empty=$('medEmpty');empty.hidden=!mediation||school.mediationResponses>0;
+    if(!empty.hidden)empty.textContent=mediationAvailability();
+
+    if(chosen?.startsWith('r:')&&!rooms.some(d=>st('r',d.room.id)===chosen))chosen=null;
+    populatePicker(rooms);updateRoomControls();
+    const bits=[quantity(graph.room.members.length,'estudiante','estudiantes'),
+                crossEnabled()?quantity(rooms.length,'aula conectada visible','aulas conectadas visibles'):'Solo esta aula'];
+    
+    $('scope').textContent=bits.join(' · ');
+    const preserve=document.activeElement?.getAttribute?.('data-token');
+    map.replaceChildren();map.setAttribute('viewBox','0 0 '+geo.W+' '+geo.H);
+    map.append(svg('title',{},'Red de '+graph.room.name),svg('desc',{},mediation?'Nominaciones de buena y mala mediación. Cada flecha sale de quien valora.':'La posición orientativa resume las relaciones positivas y negativas recibidas.'),defs());
+    map.append(svg('rect',{...geo.field,'class':'room-field',rx:14,'aria-hidden':true}));
+    const edges=svg('g',{class:'edges','aria-hidden':'true','pointer-events':'none'}),external=svg('g',{class:'rooms'}),nodes=svg('g',{class:'nodes'});
+    drawEdges(edges,bundleEdges(visible),scope.counts);drawRooms(external,rooms);drawNodes(nodes,visible,scope.counts);map.append(edges,external,nodes);
+    const hasLayer=mediation?medActive.size:active.size;
+    $('visibleCount').textContent=mediation&&!school.mediationResponses?'':hasLayer?quantity(visible.length,'mención visible','menciones visibles'):'Flechas ocultas';
+    detail(visible,scope);
+    if(preserve&&tokens.has(preserve))tokens.get(preserve).focus({preventScroll:true});
+  }
+  function sizeMap(center=false){
+    const width=scroll.clientWidth;if(!width||!geo)return;
+    const readable=Math.min(geo.W,Math.max(790,geo.W*0.79));
+    const actual=fit?width:Math.max(width,readable);
+    map.style.width=actual+'px';map.style.height=Math.round(actual*geo.H/geo.W)+'px';
+    $('fit').hidden=width>=readable-1;$('fit').textContent=fit?'Ampliar la red':'Ver red completa';$('fit').setAttribute('aria-pressed',String(fit));
+    $('panHint').hidden=fit||width>=readable-1;
+    if(center||(previousWidth!==width&&width<readable))scroll.scrollLeft=(actual-width)/2;
+    previousWidth=width;
+  }
+  for(const btn of host.querySelectorAll('button[data-kind]'))btn.addEventListener('click',()=>{
+    const k=btn.dataset.kind;if(active.has(k))active.delete(k);else active.add(k);
+    btn.setAttribute('aria-pressed',String(active.has(k)));render();
+  });
+  $('outside').addEventListener('change',()=>{render();notify(crossEnabled()?'Se incluyen menciones recibidas desde otras aulas':'Se muestran solo las menciones del aula seleccionada');});
+  $('mutual').addEventListener('change',render);
+  $('intensity').addEventListener('change',render);
+  $('relationsView').addEventListener('click',()=>setMode('relations'));
+  $('mediationView').addEventListener('click',()=>setMode('mediation'));
+  for(const btn of $('mediationLayers').querySelectorAll('button'))btn.addEventListener('click',()=>{
+    const k=btn.dataset.medKind;
+    if(medActive.has(k))medActive.delete(k);else medActive.add(k);
+    btn.setAttribute('aria-pressed',String(medActive.has(k)));render();
+  });
+  $('hideOnMap').addEventListener('click',()=>hideSelectedRoom('hiddenSummary'));
+  $('pick').addEventListener('change',e=>onChoice(e.target.value));
+  $('clearSelection').addEventListener('click',()=>{onChoice(null);$('pick').focus();});
+  $('helpButton').addEventListener('click',()=>$('help').showModal());$('closeHelp').addEventListener('click',()=>$('help').close());
+  $('flip').addEventListener('change',e=>{flipped=e.target.checked;$('horizontalHint').textContent=flipped?'Las negativas aumentan hacia la derecha.':'Las negativas aumentan hacia la izquierda.';geo=RedAula.layout(graph,flipped);render();});
+  host.addEventListener('keydown',e=>{if(e.key==='Escape'&&chosen&&!$('help').open)onChoice(null);});
+  $('fit').addEventListener('click',()=>{fit=!fit;sizeMap(true);});
+  $('outside').checked=outsideByMode[mode];$('mutual').checked=state?.mutual??false;
+  $('intensity').checked=state?.intensity??true;$('flip').checked=flipped;
+  if(flipped)$('horizontalHint').textContent='Las negativas aumentan hacia la derecha.';
+  restoreRoomFilters();
+  if(school.note){$('layerNote').hidden=false;$('layerNote').textContent=school.note;}
+  render();sizeMap(true);
+  const observer=new ResizeObserver(()=>sizeMap());observer.observe(scroll);
+  return ()=>{
+    observer.disconnect();if($('help')?.open)$('help').close();
+    outsideByMode[mode]=$('outside').checked;
+    saveState({mode,chosen,flipped,fit,active:[...active],mediators:[...medActive],outside:outsideByMode,
+      mutual:$('mutual').checked,intensity:$('intensity').checked,
+      hidden:{relations:[...hiddenByMode.relations],mediation:[...hiddenByMode.mediation]}});
+  };
+}
+window.ClaveClassroomView={mount};
+})();
 `,`/* Executive projection: uses delivered aggregates, without scoring or risk cut-offs. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.ClaveExecutive=factory();})(globalThis,()=>{
   'use strict';
@@ -1155,19 +2430,20 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   function mount(host,{model,entityId,selected,onSelect,onEvidence}){
     const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=String(text);return node;};
     const button=(text,action)=>{const b=el('button','button secondary',text);b.type='button';b.addEventListener('click',action);return b;};
+    const fromFile=node=>{if(!model.manifest.synthetic)node.setAttribute('translate','no');return node;};
     let report=root.ClaveExecutive.build(model,entityId,selected);
     if(!report.selected.length)report=root.ClaveExecutive.build(model,entityId);
     const intro=el('section','executive-intro');
     intro.append(el('p','eyebrow','Para la reunión del equipo'),el('h2','','Una mirada compartida'),el('p','',report.highlights.length?'Una selección para conversar. Abre cada dato y revisa su contexto antes de acordar los próximos pasos.':'Este ámbito no incluye datos para el resumen. Consulta las fichas y revisa la configuración del informe.'));
     const facts=el('div','executive-facts');
-    for(const [value,label]of [[report.total,'personas en este ámbito'],[report.all.length,'indicadores disponibles'],[report.period,'periodo del informe']]){const fact=el('div');fact.append(el('strong','',value),el('span','',label));facts.append(fact);}
+    for(const [value,label]of [[report.total,'personas en este ámbito'],[report.all.length,'indicadores disponibles'],[report.period,'periodo del informe']]){const fact=el('div');fact.append(label==='periodo del informe'?fromFile(el('strong','',value)):el('strong','',value),el('span','',label));facts.append(fact);}
     intro.append(facts);host.append(intro);
     if(report.all.length){
       const selection=el('details','executive-selection');selection.append(el('summary','','Elegir datos del resumen'),el('p','coverage','La selección inicial sigue las secciones del informe. No es una clasificación de riesgo. Los cambios duran esta consulta.'));
       const fields=el('div','executive-selectors'),selects=[];
       for(let index=0;index<Math.min(3,report.all.length);index++){
         const field=el('div'),label=el('label','',\`Dato \${index+1}\`),select=el('select');select.id=\`executive-pick-\${index}\`;label.htmlFor=select.id;
-        for(const item of report.all){const option=el('option','',item.label);option.value=item.id;select.append(option);}
+        for(const item of report.all){const option=fromFile(el('option','',item.label));option.value=item.id;select.append(option);}
         select.value=report.selected[index]||report.all[index].id;selects.push(select);field.append(label,select);fields.append(field);
       }
       const error=el('p','error');error.id='executive-selection-error';error.hidden=true;error.setAttribute('role','alert');
@@ -1184,11 +2460,11 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const heading=el('h2','section-title','Datos para conversar');heading.id='executive-highlights';host.append(heading);
     const cards=el('div','executive-cards');
     for(const [index,item]of report.highlights.entries()){
-      const card=el('article','card executive-card');card.append(el('p','card-type',\`\${String(index+1).padStart(2,'0')} · \${item.label}\`),el('h3','',item.question||item.label));
+      const card=el('article','card executive-card');card.append(fromFile(el('p','card-type',\`\${String(index+1).padStart(2,'0')} · \${item.label}\`)),fromFile(el('h3','',item.question||item.label)));
       if(item.type==='scale')card.append(el('p',item.mean===null?'answer status-answer':'answer',item.mean===null?'Datos insuficientes':fmt(item.mean)),el('p','coverage',\`Media del valor original\${item.unit?' · '+item.unit:''}\`));
       else if(item.type==='categorical'){
         const list=el('ul','executive-categories');
-        for(const category of item.categories){const row=el('li');row.append(el('span','',category.label),el('strong','',category.count===null?'Sin datos':\`\${fmt(category.count)}\${category.percent===null?'':\` · \${fmt(category.percent)} %\`}\`));list.append(row);}card.append(list);
+        for(const category of item.categories){const row=el('li');row.append(fromFile(el('span','',category.label)),el('strong','',category.count===null?'Sin datos':\`\${fmt(category.count)}\${category.percent===null?'':\` · \${fmt(category.percent)} %\`}\`));list.append(row);}card.append(list);
       }else if(item.type==='text')card.append(el('p','answer',fmt(item.valid)),el('p','coverage','respuestas abiertas para leer en su contexto'));
       else card.append(el('p','answer',fmt(item.links)),el('p','coverage',\`vínculos dirigidos dentro del ámbito · \${item.people} personas conectadas\`),el('p','coverage','Sin vínculos registrados no significa que no existan relaciones.'));
       if(item.valid!==null)card.append(el('p','coverage',\`\${item.valid} de \${item.total} con valor disponible\`));
@@ -1202,7 +2478,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const quality=el('details','more');quality.append(el('summary','','Cobertura de los datos'),el('p','coverage','La participación cuenta a quienes contestaron cada pregunta. Cualquier persona del censo puede recibir menciones.'));
     const qualityList=el('div','executive-quality');
     for(const item of report.all){
-      const row=el('div');row.append(el('strong','',item.label),el('span','',item.participation?root.ClaveData.participationText(item.participation):item.valid===null?'Participación por pregunta no disponible en este informe.':\`\${item.valid} de \${item.total} valores disponibles\`));
+      const row=el('div');row.append(fromFile(el('strong','',item.label)),el('span','',item.participation?root.ClaveData.participationText(item.participation):item.valid===null?'Participación por pregunta no disponible en este informe.':\`\${item.valid} de \${item.total} valores disponibles\`));
       if(item.states){
         const labels={not_answered:'No respondió',not_applicable:'No aplicable',insufficient:'Datos insuficientes'};
         const states=Object.entries(item.states).filter(([,n])=>n>0).map(([state,n])=>\`\${labels[state]}: \${n}\`);
@@ -1229,6 +2505,8 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   let model = null, entityId = null, view = 'report', generation = 0, busy = false;
   let listParent = null, guideStep = -1;
   let cleanups = [];
+  let classroomOrigin=null;
+  const classroomStates=new Map();
   const listPositions = new Map();
   const listOptions = new Map();
   let waveModels = [], waveIndex = 0;
@@ -1248,6 +2526,23 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const node = el('button', className, text); node.type = 'button'; node.addEventListener('click', action); return node;
   };
   const statusText = row => statuses[row?.status] || 'Dato no disponible';
+  const verbatim = (node,protect=true) => {if(protect)node.setAttribute('translate','no');return node;};
+  const fromFile = node => verbatim(node,model?.manifest.synthetic !== true);
+  const entityText = (node,item) => verbatim(node,item.level === 'student' || model?.manifest.synthetic !== true);
+  let protectedModel=null;
+  function protectReportParameters(){
+    if(protectedModel===model)return;
+    protectedModel=model;
+    const values=[...model.entities.values()].filter(item=>item.level==='student'||!model.manifest.synthetic).flatMap(item=>[item.id,item.label]);
+    if(!model.manifest.synthetic) {
+      values.push(model.manifest.title,model.manifest.period.label);
+      for(const field of [...model.manifest.hierarchy,...model.manifest.sections,...model.manifest.indicators]){
+        values.push(field.label,field.question,field.raw_unit);
+        for(const option of field.options||[])values.push(option.label);
+      }
+    }
+    window.ArcoI18n?.protectParameters(values);
+  }
   const name = entity => entity.label || entity.id;
   const levelLabel = level => model.manifest.hierarchy.find(item => item.id === level)?.label || level;
   // The package already contains only the authorised data. Ancestors remain
@@ -1260,6 +2555,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   function setBusy(value) {
     busy = value;
     $('open').disabled = value; $('demo-button').disabled = value;
+    $('classroom-example').disabled=value;
     $('example-choices').querySelectorAll('button').forEach(node => { node.disabled = value; });
     $('open-form').setAttribute('aria-busy', String(value));
     $('open-status').textContent = value ? 'Abriendo y comprobando el informe…' : '';
@@ -1285,7 +2581,8 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     pdfAcknowledged = false; pdfPassword='';
     if (!keepFile && $('terms-open')) $('terms-open').checked = false;
     executiveSelection = null;
-    generation++; cleanup(); model = null; recipient = null; permissions = {export_pdf:false}; pdfBusy = false;  waveModels = []; waveIndex = 0; waveAnchor = null; waveNotice = ''; $('wave-picker').replaceChildren(); $('wave-picker').hidden = true; entityId = null; view = 'report'; listParent = null;
+    classroomOrigin=null;
+    generation++; cleanup(); classroomStates.clear(); protectedModel=null;window.ArcoI18n?.protectParameters([]);model = null; recipient = null; permissions = {export_pdf:false}; pdfBusy = false;  waveModels = []; waveIndex = 0; waveAnchor = null; waveNotice = ''; $('wave-picker').replaceChildren(); $('wave-picker').hidden = true; entityId = null; view = 'report'; listParent = null;
     guideStep = -1; listPositions.clear(); listOptions.clear();
     $('workspace').hidden = true; $('welcome').hidden = false; $('close-query').hidden = true;
     ['report', 'filters', 'breadcrumbs', 'view-heading', 'view-tabs', 'guide', 'dataset-banner'].forEach(id => $(id).replaceChildren());
@@ -1298,7 +2595,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   $('close-query').addEventListener('click', close);
   window.addEventListener('pagehide', () => reset());
   $('datafile').addEventListener('change', () => reset({ keepFile: true }));
-  async function openReport(getBytes, password) {
+  async function openReport(getBytes, password, initialClassroom=false) {
     if (busy) return;
     reset({ keepFile: true });
     const current = generation; let stage = 'read'; setBusy(true); $('close-query').hidden = false;
@@ -1313,7 +2610,13 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
       waveModels = result.waves || [result]; waveIndex = 0; model = waveModels[0];
       entityId = accessRoots()[0] || [...model.entities.values()].find(item => !item.parent_id).id;
       $('welcome').hidden = true; $('workspace').hidden = false;
-      render(); $('main').focus(); announce('Informe abierto. Selecciona el ámbito que quieres consultar.');
+      if(initialClassroom&&model.manifest.synthetic){
+        const room=[...model.entities.values()].find(e=>allowed(e.id)&&window.ClaveClassroomData.sources(model,e).length);
+        if(room)entityId=room.id;
+      }
+      render();
+      if(initialClassroom)focusClassroom();else $('main').focus();
+      announce('Informe abierto. Selecciona el ámbito que quieres consultar.');
       $('datafile').value = ''; $('password').value = '';
     } catch (error) {
       if (current !== generation) return;
@@ -1352,6 +2655,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     }
     const restored=nextView==='list'?listPositions.get(\`\${waveIndex}:\${id}\`):null;
     const navigationWave=waveIndex;
+    if(classroomOrigin&&(model.entities.get(id).level!=='student'||model.entities.get(id).parent_id!==classroomOrigin.id))classroomOrigin=null;
     entityId = id; view = nextView;
     if (nextView === 'list') listParent = id;
     render();
@@ -1367,11 +2671,11 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   function render() {
     cleanup();
     if (!model) return;
-    renderWavePicker();
+    protectReportParameters();renderWavePicker();
     const entity = model.entities.get(entityId);
     const banner = $('dataset-banner'); banner.replaceChildren();
     if (model.manifest.synthetic) banner.append(el('span', 'pill', 'DATOS SIMULADOS'));
-    banner.append(el('span', '', model.manifest.title));
+    banner.append(fromFile(el('span', '', model.manifest.title)));
     if (model.manifest.provenance) {
       const p = model.manifest.provenance, details = el('details', 'context');
       details.append(el('summary', '', 'Procedencia del informe'));
@@ -1398,7 +2702,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     if (root.hidden) return;
     const label = el('label', '', 'Ola de la encuesta'); label.htmlFor = 'wave-select';
     const select = el('select'); select.id = 'wave-select';
-    waveModels.forEach((m, index) => {const option = el('option', '', m.manifest.period.label); option.value = String(index); select.append(option);});
+    waveModels.forEach((m, index) => {const option = verbatim(el('option', '', m.manifest.period.label),!m.manifest.synthetic); option.value = String(index); select.append(option);});
     select.value = String(waveIndex);
     select.addEventListener('change', () => {
       waveAnchor ||= {id: entityId, label: name(model.entities.get(entityId))};
@@ -1416,7 +2720,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     model.path(entity.id).forEach((part, index, all) => {
       if (index) root.append(el('span', '', '›'));
       const node = index === all.length - 1 || !allowed(part.id) ? el('span', '', name(part)) : button(name(part), () => navigate(part.id), '');
-      if (index === all.length - 1) node.setAttribute('aria-current', 'page'); root.append(node);
+      if (index === all.length - 1) node.setAttribute('aria-current', 'page'); root.append(entityText(node,part));
     });
   }
   function renderFilters(entity) {
@@ -1444,10 +2748,10 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
       const selectParent = parent && allowed(parent.id);
       // A fixed root is already named in the heading and breadcrumb trail.
       if (options.length === 1 && selected?.id === options[0].id && !selectParent) continue;
-      const holder = el('div', 'filter'); const label = el('label', '', level.label);
+      const holder = el('div', 'filter'); const label = fromFile(el('label', '', level.label));
       const select = el('select'); select.id = \`filter-\${level.id}\`; label.htmlFor = select.id;
       if (selectParent) { const opt = el('option', '', \`Seleccionar \${level.label.toLocaleLowerCase('es')}\`); opt.value = ''; select.append(opt); }
-      options.forEach(item => { const option = el('option', '', name(item)); option.value = item.id; option.selected = selected?.id === item.id; select.append(option); });
+      options.forEach(item => { const option = entityText(el('option', '', name(item)),item); option.value = item.id; option.selected = selected?.id === item.id; select.append(option); });
       if (!selected && selectParent) select.value = '';
       select.addEventListener('change', () => { const focusId = select.id; navigate(select.value || (selectParent ? parent.id : scope?.id)); $(focusId)?.focus({ preventScroll: true }); });
       holder.append(label, select); root.append(holder);
@@ -1461,7 +2765,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const activeRecipient={...recipient}, activePermissions={...permissions};
     pdfBusy=true;control.disabled=true;status.textContent='Preparando PDF protegido…';
     try {
-      const snapshot=window.ClavePDF.capture($('report'),{title:name(model.entities.get(entityId)),context:model.path(entityId).map(name).join(' / ')+' · '+model.manifest.period.label,view:view==='list'?'Lista de clase':view==='executive'?'Resumen ejecutivo':'Ficha',synthetic:model.manifest.synthetic===true,date:new Date().toLocaleDateString('es-ES')});
+      const snapshot=window.ClavePDF.capture($('report'),{title:name(model.entities.get(entityId)),context:model.path(entityId).map(name).join(' / ')+' · '+model.manifest.period.label,view:view==='list'?'Lista de clase':view==='executive'?'Resumen ejecutivo':'Ficha',synthetic:model.manifest.synthetic===true,date:new Date().toLocaleDateString(window.ArcoI18n?.locale||'es-ES')});
       // Yield so the progress status is painted before PDF layout begins.
       await new Promise(resolve=>setTimeout(resolve,30));
       if(stamp!==generation||currentId!==entityId||currentView!==view||currentWave!==waveIndex)return;
@@ -1477,15 +2781,19 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   }
   function renderHeading(entity) {
     const root = $('view-heading'); root.replaceChildren(); const heading = el('div');
-    heading.append(el('p', 'eyebrow', levelLabel(entity.level)), el('h1', '', name(entity)));
+    heading.append(fromFile(el('p', 'eyebrow', levelLabel(entity.level))), entityText(el('h1', '', name(entity)),entity));
     const students = model.students(entity.id);
     const context = [model.manifest.period.label, entity.level === 'student' ? \`Código \${entity.id}\` : \`\${students.length} estudiantes\`];
     heading.append(el('p', 'context', context.join(' · '))); root.append(heading);
+    if(view==='report'&&window.ClaveClassroomData?.sources(model,entity).length)
+      root.append(button('Ir a la red del aula',focusClassroom,'button quiet'));
     if (entity.level === 'student') {
       const parent = entity.parent_id;
       const origin = listParent && allowed(listParent) && model.students(listParent).some(s => s.id === entity.id) ? listParent : parent;
       const candidates = filteredStudents(origin); const siblings = candidates.some(s => s.id === entity.id) ? candidates : orderedStudents(parent); const at = siblings.findIndex(item => item.id === entity.id);
       const actions = el('div', 'student-actions');
+      if(classroomOrigin?.wave===waveIndex&&classroomOrigin.id===parent&&allowed(parent))
+        actions.append(button('Volver a la red del aula',()=>{navigate(parent,'report');focusClassroom();},'button quiet'));
       if (allowed(parent)) actions.append(button('Volver a la lista', () => navigate(listParent && allowed(listParent) && model.students(listParent).some(s => s.id === entity.id) ? listParent : parent, 'list'), 'button quiet'));
       const prev = button('←', () => navigate(siblings[at - 1].id)); prev.disabled = at <= 0; prev.setAttribute('aria-label', 'Estudiante anterior');
       const next = button('→', () => navigate(siblings[at + 1].id)); next.disabled = at === siblings.length - 1; next.setAttribute('aria-label', 'Estudiante siguiente');
@@ -1525,22 +2833,43 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     else focus();
   }
   function indicatorsFor(entity) { return model.manifest.indicators.filter(ind => ind.levels.includes(entity.level)).sort((a, b) => a.order - b.order); }
+  function focusClassroom(){
+    const id=entityId,wave=waveIndex;
+    requestAnimationFrame(()=>{
+      if(entityId!==id||waveIndex!==wave||view!=='report')return;
+      const title=$('cn-roomTitle');
+      if(title){title.focus({preventScroll:true});title.scrollIntoView({block:'start'});}
+    });
+  }
   function renderReport(entity) {
     const all = indicatorsFor(entity); const root = $('report');
     const sections = [...model.manifest.sections].sort((a, b) => a.order - b.order);
+    const classroomData=window.ClaveClassroomData;
+    const sources=classroomData?.sources(model,entity)||[];
+    const mapIds=new Set(sources.map(({ind})=>ind.id));
+    const inSummary=ind=>ind.summary&&!mapIds.has(ind.id);
     const drawSections = (container, summary) => {
       for (const section of sections) {
-        const indicators = all.filter(ind => ind.section_id === section.id && Boolean(ind.summary) === summary);
+        const indicators = all.filter(ind => ind.section_id === section.id && Boolean(inSummary(ind)) === summary);
         if (!indicators.length) continue;
         const block = el('section', 'section'); const title = el('h2', 'section-title');
-        title.append(el('span', 'section-index', String(sections.indexOf(section) + 1).padStart(2, '0')), document.createTextNode(section.label));
+        title.append(el('span', 'section-index', String(sections.indexOf(section) + 1).padStart(2, '0')), fromFile(el('span','',section.label)));
         const cards = el('div', 'cards');
         for (const indicator of indicators) cards.append(renderCard(entity, indicator));
         block.append(title, cards); container.append(block);
       }
     };
     drawSections(root, true);
-    if (all.some(ind => !ind.summary)) {
+    if(sources.length){
+      const school=classroomData.forRoom(model,entity,allowed);
+      const host=el('section');host.setAttribute('aria-labelledby','cn-roomTitle');root.append(host);
+      const mapKey=JSON.stringify([waveIndex,entity.id]);
+      cleanups.push(window.ClaveClassroomView.mount(host,{school,roomId:entity.id,state:classroomStates.get(mapKey),saveState:state=>classroomStates.set(mapKey,state),
+        onStudent:id=>{if(allowed(id)){classroomOrigin={id:entity.id,wave:waveIndex};navigate(id,'report');}},
+        onRoom:id=>{if(allowed(id)){navigate(id,'report');focusClassroom();}}
+      }));
+    }
+    if (all.some(ind => !inSummary(ind))) {
       const details = el('details', 'more'); details.id = 'more-indicators';
       details.append(el('summary', '', 'Ver más indicadores'));
       let drawn=false;
@@ -1552,9 +2881,9 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   function renderCard(entity, indicator) {
     const card = el('article', \`card \${['network', 'text'].includes(indicator.type) ? 'full' : ''}\`);
     card.dataset.indicator = indicator.id;
-    const title = el('h3', '', indicator.question || indicator.label); title.id = \`indicator-\${encodeURIComponent(indicator.id)}\`;
+    const title = fromFile(el('h3', '', indicator.question || indicator.label)); title.id = \`indicator-\${encodeURIComponent(indicator.id)}\`;
     card.setAttribute('aria-labelledby', title.id);
-    card.append(el('p', 'card-type', indicator.label), title);
+    card.append(fromFile(el('p', 'card-type', indicator.label)), title);
     if (indicator.type === 'scale') renderScale(card, entity, indicator);
     if (indicator.type === 'categorical') renderCategory(card, entity, indicator);
     if (indicator.type === 'text') renderText(card, entity, indicator);
@@ -1574,7 +2903,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     if (indicator.description || indicator.explanation) {
       const details = el('details', 'explanation'), summary = el('summary', '', 'Sobre este dato');
       summary.id = \`explanation-\${encodeURIComponent(indicator.id)}\`; summary.setAttribute('aria-labelledby', \`\${summary.id} \${title.id}\`);
-      details.append(summary, el('p', '', indicator.description || indicator.explanation)); card.append(details);
+      details.append(summary, fromFile(el('p', '', indicator.description || indicator.explanation))); card.append(details);
     }
     return card;
   }
@@ -1639,7 +2968,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     if (entity.level === 'student') {
       const row = model.value(entity.id, indicator.id);
       const label = observed(row) ? (indicator.options.find(option => option.id === row.value)?.label || row.value) : statusText(row);
-      card.append(el('p', 'answer status-answer', label));
+      card.append(verbatim(el('p', 'answer status-answer', label),observed(row) && !model.manifest.synthetic));
       if(model.networkParticipation(entity.parent_id,indicator.id)?.operation==='received_flag') appendInformants(card,entity,indicator);
       return;
     }
@@ -1647,7 +2976,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     for (const option of indicator.options) {
       const count = rows.find(row => row.statistic === 'count' && row.category === option.id);
       const percent = rows.find(row => row.statistic === 'percent' && row.category === option.id);
-      const group = el('div'); const top = el('div', 'category-top'); top.append(el('span', '', option.label));
+      const group = el('div'); const top = el('div', 'category-top'); top.append(fromFile(el('span', '', option.label)));
       const number = el('strong', '', observed(count) ? fmt(count.value) : statusText(count));
       if (observed(percent)) number.append(el('small', '', \` · \${fmt(percent.value)} %\`));
       const matching = studentsForCategory(entity.id, indicator.id, option.id);
@@ -1671,7 +3000,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
   }
   function renderText(card, entity, indicator) {
     if (entity.level === 'student') {
-      const row = model.value(entity.id, indicator.id); card.append(el('blockquote', 'text-response', observed(row) ? row.value : statusText(row))); return;
+      const row = model.value(entity.id, indicator.id); card.append(verbatim(el('blockquote', 'text-response', observed(row) ? row.value : statusText(row)),observed(row))); return;
     }
     const students = model.students(entity.id); const rows = students.map(student => ({ student, row: model.value(student.id, indicator.id) })).filter(item => observed(item.row));
     const label = el('label', '', 'Buscar en las respuestas'); const search = el('input', 'text-filter'); search.type = 'search'; search.id = \`text-\${encodeURIComponent(indicator.id)}\`; label.htmlFor = search.id;
@@ -1685,7 +3014,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     const show = () => {
       const q = search.value.toLocaleLowerCase('es'); const found = rows.filter(item => item.row.value.toLocaleLowerCase('es').includes(q));
       results.replaceChildren(); const list = el('ul', 'text-list');
-      found.slice(page * 6, page * 6 + 6).forEach(item => { const li = el('li'); li.append(el('blockquote', '', item.row.value), button(name(item.student), () => navigate(item.student.id), '')); list.append(li); }); results.append(list);
+      found.slice(page * 6, page * 6 + 6).forEach(item => { const li = el('li'); li.append(verbatim(el('blockquote', '', item.row.value)), verbatim(button(name(item.student), () => navigate(item.student.id), ''))); list.append(li); }); results.append(list);
       if (!found.length) results.append(el('p', 'coverage', 'No hay respuestas que coincidan.'));
       prev.disabled = page === 0; next.disabled = (page + 1) * 6 >= found.length;
       pageText.textContent = \`\${found.length ? page * 6 + 1 : 0}–\${Math.min(found.length, (page + 1) * 6)} de \${found.length} respuestas\`;
@@ -1750,7 +3079,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     search.addEventListener('input', () => { settings.query = search.value;update(); });searchField.append(label, search);tools.append(searchField,clear);host.append(tools,status);
     const mobileSort = el('div', 'list-mobile-sort'), sortField = el('div'), sortLabel = el('label', '', 'Ordenar por'), sortSelect = el('select');
     sortSelect.id = 'list-sort';sortLabel.htmlFor = sortSelect.id;
-    for (const column of [{id:'name',label:'Estudiante'},...columns]) {const option=el('option','',column.label);option.value=column.id;sortSelect.append(option);}
+    for (const column of [{id:'name',label:'Estudiante'},...columns]) {const option=verbatim(el('option','',column.label),column.id!=='name'&&!model.manifest.synthetic);option.value=column.id;sortSelect.append(option);}
     const sortDirection=button('',()=>{settings.order.direction*=-1;update();},'button quiet');sortDirection.id='list-sort-direction';
     sortSelect.addEventListener('change',()=>{settings.order={key:sortSelect.value,direction:1};update();});sortField.append(sortLabel,sortSelect);mobileSort.append(sortField,sortDirection);host.append(mobileSort);
     host.append(el('p', 'table-note', 'Abre un nombre para consultar su ficha. Las cifras muestran los valores originales.'));
@@ -1760,7 +3089,7 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     for (const column of [{ id: 'name', label: 'Estudiante' }, ...columns]) {
       const th = el('th'); th.scope = 'col';
       const sort = button('', () => { settings.order = { key: column.id, direction: settings.order.key === column.id ? -settings.order.direction : 1 };update();sort.focus(); }, '');
-      sortHeaders.push({column,th,sort});th.append(sort);header.append(th);
+      if(column.id!=='name'&&!model.manifest.synthetic)verbatim(sort);sortHeaders.push({column,th,sort});th.append(sort);header.append(th);
     }
     thead.append(header); const tbody = el('tbody');
     const empty = el('p','empty','No hay estudiantes que coincidan. Borra la búsqueda o cambia el filtro.');
@@ -1774,16 +3103,16 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
         sort.textContent=\`\${column.label} \${active?(order.direction===1?'↑':'↓'):'↕'}\`;
       }
       for (const student of students) {
-      const tr = el('tr'); const first = el('th'); first.scope = 'row'; const studentButton=button(name(student), () => { listParent = entity.id; navigate(student.id); }, 'student-name');studentButton.dataset.student=student.id;first.append(studentButton); tr.append(first);
-      if(name(student)!==student.id)first.append(el('small','student-code',student.id));
+      const tr = el('tr'); const first = el('th'); first.scope = 'row'; const studentButton=button(name(student), () => { listParent = entity.id; navigate(student.id); }, 'student-name');studentButton.dataset.student=student.id;first.append(verbatim(studentButton)); tr.append(first);
+      if(name(student)!==student.id)first.append(verbatim(el('small','student-code',student.id)));
       const studentPath=model.path(student.id),scopeIndex=studentPath.findIndex(part=>part.id===entity.id);
       const classContext=studentPath.slice(scopeIndex+1,-1).map(name).join(' · ');
-      if(classContext)first.append(el('small','student-class',classContext));
+      if(classContext)first.append(fromFile(el('small','student-class',classContext)));
       for (const indicator of columns) {
         const row = model.value(student.id, indicator.id); let text = statusText(row);
         if (observed(row)) text = indicator.type === 'categorical' ? indicator.options.find(option => option.id === row.value)?.label || row.value : isValue(row.raw_value) ? fmt(row.raw_value) : fmt(row.value);
         else if (indicator.type === 'scale' && row?.status === 'insufficient' && isValue(row.raw_value)) text = \`\${fmt(row.raw_value)} · Sin puntuación\`;
-        const cell=el('td', observed(row) ? '' : 'muted-value', text);cell.dataset.label=indicator.label;tr.append(cell);
+        const cell=verbatim(el('td', observed(row) ? '' : 'muted-value', text),observed(row) && indicator.type==='categorical' && !model.manifest.synthetic);cell.dataset.label=indicator.label;tr.append(cell);
       }
       tbody.append(tr);
       }
@@ -1836,6 +3165,14 @@ body{font-family:var(--arco-font);font-size:15px;line-height:1.6}.topbar{height:
     if(!model||model.manifest.synthetic!==true){reset();throw Error('No se ha podido abrir el informe simulado. Vuelve a DOVELA y crea el acceso de nuevo.');}
     announce('Tu contraseña de prueba se ha introducido automáticamente. Puedes explorar el informe.');
   });
+  if(!previewMode){
+    const showClassroom=()=>openReport(async()=>{
+      if(!window.CLAVE_CLASSROOM_PACKAGE)await window.ArcoWebResources?.load('classroom-demo');
+      return new TextEncoder().encode(JSON.stringify(window.CLAVE_CLASSROOM_PACKAGE)).buffer;
+    },window.CLAVE_DEMO_PASSWORD,true);
+    $('classroom-example').addEventListener('click',showClassroom);
+    if(window.location?.hash==='#red-aula')showClassroom();
+  }
   if(!previewMode&&Array.isArray(window.CLAVE_EXAMPLES)){
     const holder=$('example-choices');
     for(const example of window.CLAVE_EXAMPLES){

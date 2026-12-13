@@ -1,6 +1,6 @@
 # ARCO
 
-Edición V1.00, 2026-11-23.
+Edición V1.00 del 23 de noviembre de 2026. Web y descargas actualizadas el 13 de diciembre de 2026.
 
 [SALMER recoge · DOVELA prepara · CLAVE permite consultar](https://teoriadejuego.github.io/arco/).
 
@@ -22,4 +22,4 @@ Licencias: LICENCIA-SheetJS.txt, LICENCIAS-PDF.txt, assets/fonts/OFL.txt y share
 
 Antonio Alfonso Costillo (Universidad de Sevilla) es el autor de ARCO. La distribución web incluye los ejemplos ficticios y las herramientas de consulta y preparación de informes. El desarrollo propio se publica con derechos reservados. Las licencias incluidas se aplican a los componentes de terceros.
 
-La versión técnica es 1.0.0. Las aplicaciones descargables corresponden a la edición ARCO V1.00 de la revisión de fuentes `9df1429f14b7391c95dd7998ff6ac23aba609a30`. La [ficha de cita](CITATION.cff) identifica esta distribución.
+La versión técnica es 1.0.0. Las aplicaciones descargables corresponden a la edición ARCO V1.00 de la revisión de fuentes `e1b259078ae0d83372136cc478e9834c109c5c47`. La [ficha de cita](CITATION.cff) identifica esta distribución.

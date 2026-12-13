@@ -5,18 +5,18 @@
   "files": [
     {
       "name": "CLAVE.html",
-      "bytes": 5940358,
-      "sha256": "03eac1fa8c17cbacf1836e9f18e6b5be9484f237887ead0b3172992c1edb1339"
+      "bytes": 6428907,
+      "sha256": "9fd3cfb6cc49404aa81b5dc9418fe9a6fdba703782be3f3ddf97008ea86f3f98"
     },
     {
       "name": "demo-convivencia.arco",
       "bytes": 138604,
-      "sha256": "3b76989e248cd1a7e71351c84e9de7582a63a1ec3b289a970132921f589bf887"
+      "sha256": "7af607380b9458255dae72614a2e89a7ae041eae3c11e67dab11b26cd52852f7"
     },
     {
       "name": "demo-titulacion.arco",
       "bytes": 164680,
-      "sha256": "9300ba4552ef8092193aaddccb1041b8364983e974bc8f9848595cd8c0bc2f4c"
+      "sha256": "6e1dbbb473ffc9a7482521ea2d0b7713cdd55ebb05b8cb05297bf6195ad71940"
     },
     {
       "name": "LEEME.txt",
